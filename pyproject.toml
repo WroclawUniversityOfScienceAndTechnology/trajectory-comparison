@@ -1,0 +1,28 @@
+[build-system]
+requires = ["poetry-core>=1.8.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+name = "trajectory-comparison"
+version = "0.1.0"
+description = "Compare movement trajectories recorded with the Medband system."
+authors = ["Andrzej Aksenczuk <andrzej.aksenczuk@pwr.edu.pl>"]
+readme = "readme.md"
+packages = [
+    { include = "rgb_compare", from = "src" },
+    { include = "compare_mod.py", from = "src" },
+]
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+matplotlib = "^3.10"
+scipy = "^1.15"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3"
+
+[tool.poetry.scripts]
+trajectory-comparison = "compare_mod:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

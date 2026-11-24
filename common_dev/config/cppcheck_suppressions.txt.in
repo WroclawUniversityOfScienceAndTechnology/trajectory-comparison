@@ -1,0 +1,15 @@
+//Stos cppcheck report errors regarding supression rules.
+unmatchedSuppression:*
+//While cppcheck states to work fine with missing standard library files, it
+//still reports a lot of errors regarding those. So, ignore these.
+missingIncludeSystem:*
+*:${CMAKE_BINARY_DIR}/*
+// because of gtest macros
+syntaxError:${CMAKE_SOURCE_DIR}/tests/*
+// because of cppcheck not being able to find usages in test
+unusedFunction:${CMAKE_SOURCE_DIR}/src/* 
+//third party libraries
+*:*src/bsp/* 
+// because of cppcheck not being able to find usages in test
+unusedFunction:${CMAKE_SOURCE_DIR}/src/*
+
