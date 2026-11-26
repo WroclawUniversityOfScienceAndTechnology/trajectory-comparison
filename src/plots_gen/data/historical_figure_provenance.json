@@ -1,0 +1,57 @@
+{
+  "report_docx": {
+    "path": "Research Reports/published/Sprawozdanie_etap_2.docx",
+    "sha256": "d17d4e3e1944867e6111cc7f425bd99b8e82c01d7644e2131c2506f0dad1cfeb"
+  },
+  "report_pdf": {
+    "path": "Research Reports/published/Sprawozdanie_etap_2.pdf",
+    "sha256": "250c1516a58505f009c56d2197d607f548746cc7953f4067403797b67ad8af25"
+  },
+  "member": "word/media/image2.png",
+  "original_png": {
+    "path": "Stage2_Figure2_original.png",
+    "sha256": "84fbc51fd44b887ceff14e2aedb428c1e736f67acbab671a1c6c69e527b39a5b",
+    "path_scope": "packaged plot data directory"
+  },
+  "figure": "Report Figure 2, printed page 15, section 7.2.1",
+  "operation": "Byte-for-byte extraction; no digitisation, refit or alteration",
+  "interpretation": "Historical in-sample model-coordinate fit; source legend retained",
+  "original_code": [
+    {
+      "sha256": "34187895a0e649c39c51bbf1ffc28691621f7e9d5b1cd65b2528e4d1e44f32c0",
+      "source_file": "compare_mod.py"
+    },
+    {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_file": "rgb_compare/__init__.py"
+    },
+    {
+      "sha256": "500bfb0759f7058f1be7ead4391f604eb64732875b50bb44c8869d774177f285",
+      "source_file": "rgb_compare/compare_positions.py"
+    },
+    {
+      "sha256": "27bbb49e4f29b5200cdc71be9befe0428217a560457db1affcf12c52d5b037b2",
+      "source_file": "rgb_compare/poly_approx_multi.py"
+    },
+    {
+      "sha256": "4d6fdeb8eafecc86a715dcad5014a10a610cd16bde63bbe4386730daf054189d",
+      "source_file": "rgb_compare/rgb_base.py"
+    },
+    {
+      "sha256": "dc401d5b9a643c8e3778e9f55b1f8a807b9910f260033cadaaeb30ec33ff96e3",
+      "source_file": "rgb_compare/rgb_data_parsing.py"
+    },
+    {
+      "sha256": "e0ac8a8b0c163c38597e0dfd65e22438e17452d6328f1ffc68e1c7fe13628b84",
+      "source_file": "rgb_compare/rgb_filters.py"
+    },
+    {
+      "sha256": "16708bd27bf83ff950ac41830fd7bdfdc9b420744959b7c4e1bded3fff89bb0e",
+      "source_file": "rgb_compare/rgb_helpers.py"
+    },
+    {
+      "sha256": "7e12f89d3b9ba41f48e00623cb81a45dd6498c37232f3dc6d65c07a268e02471",
+      "source_file": "rgb_compare/rgb_plot.py"
+    }
+  ]
+}

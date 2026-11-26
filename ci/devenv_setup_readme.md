@@ -9,6 +9,9 @@ source .venv/bin/activate
 
 Poetry creates `.venv` in the repository and installs the dependencies pinned in
 `poetry.lock`. Run commands with `poetry run` or activate this environment first.
+If another environment is already active, run `deactivate` before setup and
+activation. The setup script ignores inherited environment activation variables
+and verifies that the installed CLI module comes from this checkout.
 
 See the [project README](../readme.md) for setup on Windows, example comparisons,
 input formats, output statistics, and test commands.

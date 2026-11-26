@@ -1,0 +1,2494 @@
+[
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A01SQT0_1_interp.csv",
+    "size": 9567102,
+    "compressed": 3155226,
+    "crc": 2024106022,
+    "offset": 849446261
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A01SQT0_2_interp.csv",
+    "size": 8500674,
+    "compressed": 2820412,
+    "crc": 3573727940,
+    "offset": 852601573
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A01SQT1_1_interp.csv",
+    "size": 8155866,
+    "compressed": 2720900,
+    "crc": 3129607551,
+    "offset": 855422071
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A01SQT1_2_interp.csv",
+    "size": 5101252,
+    "compressed": 1709057,
+    "crc": 131703327,
+    "offset": 858143057
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A02SQT0_1_interp.csv",
+    "size": 2771140,
+    "compressed": 940197,
+    "crc": 3560122241,
+    "offset": 880512101
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A02SQT0_2_interp.csv",
+    "size": 3038409,
+    "compressed": 1015096,
+    "crc": 2705359427,
+    "offset": 881452384
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A02SQT1_1_interp.csv",
+    "size": 3744622,
+    "compressed": 1259061,
+    "crc": 4235073389,
+    "offset": 882467566
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A02SQT1_2_interp.csv",
+    "size": 3694872,
+    "compressed": 1242120,
+    "crc": 3146321373,
+    "offset": 883726713
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A03SQT0_1_interp.csv",
+    "size": 5385274,
+    "compressed": 1774833,
+    "crc": 2515268949,
+    "offset": 913508782
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A03SQT0_2_interp.csv",
+    "size": 5227194,
+    "compressed": 1727232,
+    "crc": 1352812838,
+    "offset": 915283701
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A03SQT1_1_interp.csv",
+    "size": 4887999,
+    "compressed": 1634433,
+    "crc": 4197128659,
+    "offset": 917011019
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A03SQT1_2_interp.csv",
+    "size": 6553740,
+    "compressed": 2161476,
+    "crc": 2249782957,
+    "offset": 918645538
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A05SQT0_1_interp.csv",
+    "size": 4283400,
+    "compressed": 1405479,
+    "crc": 3095647357,
+    "offset": 970659380
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A05SQT0_2_interp.csv",
+    "size": 4187385,
+    "compressed": 1356592,
+    "crc": 1588589351,
+    "offset": 972064945
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A05SQT1_1_interp.csv",
+    "size": 4897988,
+    "compressed": 1594176,
+    "crc": 3593963849,
+    "offset": 973421623
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A05SQT1_2_interp.csv",
+    "size": 4623586,
+    "compressed": 1522382,
+    "crc": 2270510669,
+    "offset": 975015885
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A06SQT0_1_interp.csv",
+    "size": 2446593,
+    "compressed": 798576,
+    "crc": 1136882603,
+    "offset": 1000915833
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A06SQT0_2_interp.csv",
+    "size": 2337026,
+    "compressed": 769655,
+    "crc": 1616614642,
+    "offset": 1001714495
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A06SQT1_1_interp.csv",
+    "size": 2951069,
+    "compressed": 963084,
+    "crc": 1325159025,
+    "offset": 1002484236
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A06SQT1_2_interp.csv",
+    "size": 2404695,
+    "compressed": 776552,
+    "crc": 1073757320,
+    "offset": 1003447406
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A07SQT0_1_interp.csv",
+    "size": 2735740,
+    "compressed": 903237,
+    "crc": 1453642068,
+    "offset": 1032205391
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A07SQT0_2_interp.csv",
+    "size": 2772058,
+    "compressed": 913486,
+    "crc": 2995907120,
+    "offset": 1033108714
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A07SQT1_1_interp.csv",
+    "size": 3193988,
+    "compressed": 1043881,
+    "crc": 776349023,
+    "offset": 1034022286
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A07SQT1_2_interp.csv",
+    "size": 2677269,
+    "compressed": 776807,
+    "crc": 1923302125,
+    "offset": 1035066253
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A08SQT0_1_interp.csv",
+    "size": 3000126,
+    "compressed": 981470,
+    "crc": 2759445778,
+    "offset": 1069206660
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A08SQT0_2_interp.csv",
+    "size": 2778307,
+    "compressed": 915168,
+    "crc": 2789643634,
+    "offset": 1070188216
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A08SQT1_1_interp.csv",
+    "size": 2953755,
+    "compressed": 962107,
+    "crc": 399926126,
+    "offset": 1071103470
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A08SQT1_2_interp.csv",
+    "size": 3120189,
+    "compressed": 1026578,
+    "crc": 263845965,
+    "offset": 1072065663
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A09SQT0_1_interp.csv",
+    "size": 5054342,
+    "compressed": 1696990,
+    "crc": 2163682382,
+    "offset": 1104014804
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A09SQT0_2_interp.csv",
+    "size": 5241854,
+    "compressed": 1778619,
+    "crc": 743364799,
+    "offset": 1105711880
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A09SQT1_1_interp.csv",
+    "size": 5504078,
+    "compressed": 1860027,
+    "crc": 4241738209,
+    "offset": 1107490585
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A09SQT1_2_interp.csv",
+    "size": 5738070,
+    "compressed": 1945838,
+    "crc": 1452292377,
+    "offset": 1109350698
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A10SQT0_1_interp.csv",
+    "size": 6138200,
+    "compressed": 1921689,
+    "crc": 2521312780,
+    "offset": 1144721232
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A10SQT0_2_interp.csv",
+    "size": 5794638,
+    "compressed": 1916179,
+    "crc": 3312900028,
+    "offset": 1146643007
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A10SQT1_1_interp.csv",
+    "size": 6417574,
+    "compressed": 2145283,
+    "crc": 3112209104,
+    "offset": 1148559272
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/A/A10SQT1_2_interp.csv",
+    "size": 5938296,
+    "compressed": 1960891,
+    "crc": 2152364619,
+    "offset": 1150704641
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B01SQT0_1_interp.csv",
+    "size": 6268633,
+    "compressed": 2049368,
+    "crc": 2586146639,
+    "offset": 1183467016
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B01SQT0_2_interp.csv",
+    "size": 4782508,
+    "compressed": 1607562,
+    "crc": 2618338844,
+    "offset": 1185516470
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B01SQT1_1_interp.csv",
+    "size": 5857028,
+    "compressed": 1961793,
+    "crc": 1066660517,
+    "offset": 1187124118
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B01SQT1_2_interp.csv",
+    "size": 6561680,
+    "compressed": 2171166,
+    "crc": 2524532909,
+    "offset": 1189085997
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B02SQT0_1_interp.csv",
+    "size": 5488146,
+    "compressed": 1633993,
+    "crc": 2859694326,
+    "offset": 1227818561
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B02SQT0_2_interp.csv",
+    "size": 5599701,
+    "compressed": 1774821,
+    "crc": 536166303,
+    "offset": 1229452640
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B02SQT1_1_interp.csv",
+    "size": 5640783,
+    "compressed": 1907555,
+    "crc": 2291689118,
+    "offset": 1231227547
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B02SQT1_2_interp.csv",
+    "size": 5855028,
+    "compressed": 1974704,
+    "crc": 1458465760,
+    "offset": 1233135188
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B03SQT0_1_interp.csv",
+    "size": 1492884,
+    "compressed": 501202,
+    "crc": 658823055,
+    "offset": 1246462628
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B03SQT0_2_interp.csv",
+    "size": 1979889,
+    "compressed": 642600,
+    "crc": 530666430,
+    "offset": 1246963916
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B03SQT1_1_interp.csv",
+    "size": 2239488,
+    "compressed": 733202,
+    "crc": 2406628088,
+    "offset": 1247606602
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B03SQT1_2_interp.csv",
+    "size": 1838500,
+    "compressed": 610924,
+    "crc": 3469366262,
+    "offset": 1248339890
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B04SQT0_1_interp.csv",
+    "size": 2244493,
+    "compressed": 747376,
+    "crc": 3998535057,
+    "offset": 1261585954
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B04SQT0_2_interp.csv",
+    "size": 2348130,
+    "compressed": 769741,
+    "crc": 3455436826,
+    "offset": 1262333416
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B04SQT1_1_interp.csv",
+    "size": 3204537,
+    "compressed": 1037620,
+    "crc": 1307532398,
+    "offset": 1263103243
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B04SQT1_2_interp.csv",
+    "size": 2727000,
+    "compressed": 888903,
+    "crc": 3022597329,
+    "offset": 1264140949
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B05SQT0_1_interp.csv",
+    "size": 1158309,
+    "compressed": 397353,
+    "crc": 2692548734,
+    "offset": 1276271191
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B05SQT0_2_interp.csv",
+    "size": 1178621,
+    "compressed": 401731,
+    "crc": 3726403270,
+    "offset": 1276668630
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B05SQT1_1_interp.csv",
+    "size": 2009957,
+    "compressed": 679911,
+    "crc": 3821620813,
+    "offset": 1277070447
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/B/B05SQT1_2_interp.csv",
+    "size": 1522599,
+    "compressed": 523679,
+    "crc": 1627489527,
+    "offset": 1277750444
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C01SQT0_1_interp.csv",
+    "size": 5165141,
+    "compressed": 1720044,
+    "crc": 3596989921,
+    "offset": 1305051255
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C01SQT0_2_interp.csv",
+    "size": 4807211,
+    "compressed": 1561326,
+    "crc": 892218684,
+    "offset": 1306771385
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C01SQT1_1_interp.csv",
+    "size": 5364997,
+    "compressed": 1765115,
+    "crc": 2352521201,
+    "offset": 1308332797
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C01SQT1_2_interp.csv",
+    "size": 5276297,
+    "compressed": 1732479,
+    "crc": 3576079571,
+    "offset": 1310097998
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C02SQT0_1_interp.csv",
+    "size": 1809849,
+    "compressed": 591400,
+    "crc": 1729912445,
+    "offset": 1322933594
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C02SQT0_2_interp.csv",
+    "size": 2128223,
+    "compressed": 677117,
+    "crc": 61223972,
+    "offset": 1323525080
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C02SQT1_1_interp.csv",
+    "size": 2987255,
+    "compressed": 957203,
+    "crc": 3128315914,
+    "offset": 1324202283
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C02SQT1_2_interp.csv",
+    "size": 2016779,
+    "compressed": 667993,
+    "crc": 2515658471,
+    "offset": 1325159572
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C03SQT0_1_interp.csv",
+    "size": 1892369,
+    "compressed": 626140,
+    "crc": 397305592,
+    "offset": 1338218416
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C03SQT0_2_interp.csv",
+    "size": 2504109,
+    "compressed": 806843,
+    "crc": 702516162,
+    "offset": 1338844642
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C03SQT1_1_interp.csv",
+    "size": 2208601,
+    "compressed": 707162,
+    "crc": 1658231827,
+    "offset": 1339651571
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C03SQT1_2_interp.csv",
+    "size": 1681919,
+    "compressed": 554821,
+    "crc": 3644705966,
+    "offset": 1340358819
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C04SQT0_1_interp.csv",
+    "size": 1498583,
+    "compressed": 494787,
+    "crc": 1126608450,
+    "offset": 1353777711
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C04SQT0_2_interp.csv",
+    "size": 1577848,
+    "compressed": 512418,
+    "crc": 1606154398,
+    "offset": 1354272584
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C04SQT1_1_interp.csv",
+    "size": 2284156,
+    "compressed": 756435,
+    "crc": 801297760,
+    "offset": 1354785088
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C04SQT1_2_interp.csv",
+    "size": 1780154,
+    "compressed": 595295,
+    "crc": 2582520454,
+    "offset": 1355541609
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C05SQT0_1_interp.csv",
+    "size": 3348172,
+    "compressed": 1058485,
+    "crc": 3903561953,
+    "offset": 1371823602
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C05SQT0_2_interp.csv",
+    "size": 2915972,
+    "compressed": 922902,
+    "crc": 218211902,
+    "offset": 1372882173
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C05SQT1_1_interp.csv",
+    "size": 3277403,
+    "compressed": 1009094,
+    "crc": 221146448,
+    "offset": 1373805161
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/C/C05SQT1_2_interp.csv",
+    "size": 2181088,
+    "compressed": 702601,
+    "crc": 2110515468,
+    "offset": 1374814341
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D01SQT0_1_interp.csv",
+    "size": 2498789,
+    "compressed": 812916,
+    "crc": 1050311146,
+    "offset": 1403536946
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D01SQT0_2_interp.csv",
+    "size": 2919485,
+    "compressed": 946909,
+    "crc": 1799422216,
+    "offset": 1404349948
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D01SQT1_1_interp.csv",
+    "size": 2903527,
+    "compressed": 955825,
+    "crc": 2401934317,
+    "offset": 1405296943
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D01SQT1_2_interp.csv",
+    "size": 2515575,
+    "compressed": 835630,
+    "crc": 2519603284,
+    "offset": 1406252854
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D02SQT0_1_interp.csv",
+    "size": 3543926,
+    "compressed": 1196906,
+    "crc": 3162392916,
+    "offset": 1427352880
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D02SQT0_2_interp.csv",
+    "size": 3239914,
+    "compressed": 1089923,
+    "crc": 3834125932,
+    "offset": 1428549872
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D02SQT1_1_interp.csv",
+    "size": 3524736,
+    "compressed": 1195463,
+    "crc": 1462248458,
+    "offset": 1429639881
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D02SQT1_2_interp.csv",
+    "size": 7445163,
+    "compressed": 2373841,
+    "crc": 4232299122,
+    "offset": 1430835430
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D03SQT0_1_interp.csv",
+    "size": 2856681,
+    "compressed": 953415,
+    "crc": 292056081,
+    "offset": 1455854342
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D03SQT0_2_interp.csv",
+    "size": 1884858,
+    "compressed": 616709,
+    "crc": 2725244474,
+    "offset": 1456807843
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D03SQT1_1_interp.csv",
+    "size": 4496753,
+    "compressed": 1308695,
+    "crc": 87074094,
+    "offset": 1457424638
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D03SQT1_2_interp.csv",
+    "size": 2924135,
+    "compressed": 977315,
+    "crc": 597220547,
+    "offset": 1458733419
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D04SQT0_1_interp.csv",
+    "size": 1297149,
+    "compressed": 424777,
+    "crc": 698351044,
+    "offset": 1470044831
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D04SQT0_2_interp.csv",
+    "size": 1528864,
+    "compressed": 487431,
+    "crc": 2992144502,
+    "offset": 1470469694
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D04SQT1_1_interp.csv",
+    "size": 1533596,
+    "compressed": 508029,
+    "crc": 276172650,
+    "offset": 1470957211
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D04SQT1_2_interp.csv",
+    "size": 1645972,
+    "compressed": 550103,
+    "crc": 2472878259,
+    "offset": 1471465326
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D05SQT0_1_interp.csv",
+    "size": 1739982,
+    "compressed": 552317,
+    "crc": 2071006250,
+    "offset": 1481026041
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D05SQT0_2_interp.csv",
+    "size": 1697241,
+    "compressed": 530791,
+    "crc": 3542837522,
+    "offset": 1481578444
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D05SQT1_1_interp.csv",
+    "size": 1966331,
+    "compressed": 638376,
+    "crc": 1489170725,
+    "offset": 1482109321
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/D/D05SQT1_2_interp.csv",
+    "size": 1665086,
+    "compressed": 543211,
+    "crc": 745348161,
+    "offset": 1482747783
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E01SQT0_1_interp.csv",
+    "size": 1607469,
+    "compressed": 545505,
+    "crc": 1264763607,
+    "offset": 1497673613
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E01SQT0_2_interp.csv",
+    "size": 1760945,
+    "compressed": 596314,
+    "crc": 619906492,
+    "offset": 1498219204
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E01SQT1_1_interp.csv",
+    "size": 2445406,
+    "compressed": 827318,
+    "crc": 3065935230,
+    "offset": 1498815604
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E01SQT1_2_interp.csv",
+    "size": 1961849,
+    "compressed": 669296,
+    "crc": 4078282166,
+    "offset": 1499643008
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E02SQT0_1_interp.csv",
+    "size": 1486848,
+    "compressed": 495700,
+    "crc": 870961313,
+    "offset": 1512466321
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E02SQT0_2_interp.csv",
+    "size": 1884567,
+    "compressed": 615079,
+    "crc": 2466790432,
+    "offset": 1512962107
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E02SQT1_1_interp.csv",
+    "size": 3560997,
+    "compressed": 1174072,
+    "crc": 2574637369,
+    "offset": 1513577272
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E02SQT1_2_interp.csv",
+    "size": 2192078,
+    "compressed": 727920,
+    "crc": 3996776907,
+    "offset": 1514751430
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E03SQT0_1_interp.csv",
+    "size": 1708144,
+    "compressed": 564316,
+    "crc": 2021904446,
+    "offset": 1526794588
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E03SQT0_2_interp.csv",
+    "size": 1812381,
+    "compressed": 599050,
+    "crc": 2571721258,
+    "offset": 1527358990
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E03SQT1_1_interp.csv",
+    "size": 2323900,
+    "compressed": 757191,
+    "crc": 3679323708,
+    "offset": 1527958126
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E03SQT1_2_interp.csv",
+    "size": 2025761,
+    "compressed": 667473,
+    "crc": 1389320424,
+    "offset": 1528715403
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E04SQT0_1_interp.csv",
+    "size": 2414937,
+    "compressed": 778194,
+    "crc": 3189183158,
+    "offset": 1543297875
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E04SQT0_2_interp.csv",
+    "size": 3171877,
+    "compressed": 1008790,
+    "crc": 276232397,
+    "offset": 1544076155
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E04SQT1_1_interp.csv",
+    "size": 2878034,
+    "compressed": 917982,
+    "crc": 1623768360,
+    "offset": 1545085031
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E04SQT1_2_interp.csv",
+    "size": 2300605,
+    "compressed": 747010,
+    "crc": 2345140022,
+    "offset": 1546003099
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E05SQT0_1_interp.csv",
+    "size": 1856908,
+    "compressed": 620956,
+    "crc": 3919910853,
+    "offset": 1559226651
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E05SQT0_2_interp.csv",
+    "size": 2373522,
+    "compressed": 770564,
+    "crc": 2357550750,
+    "offset": 1559847693
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E05SQT1_1_interp.csv",
+    "size": 2817697,
+    "compressed": 910062,
+    "crc": 3604338823,
+    "offset": 1560618343
+  },
+  {
+    "name": "optical interp/rigid_bodies/lower/E/E05SQT1_2_interp.csv",
+    "size": 3515423,
+    "compressed": 1152299,
+    "crc": 3152717252,
+    "offset": 1561528491
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A01EAH0_1_interp.csv",
+    "size": 6855267,
+    "compressed": 2390734,
+    "crc": 1895540747,
+    "offset": 1564720835
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A01EAH0_2_interp.csv",
+    "size": 5903763,
+    "compressed": 2074939,
+    "crc": 1004162643,
+    "offset": 1567111655
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A01EAH1_1_interp.csv",
+    "size": 4787548,
+    "compressed": 1650957,
+    "crc": 2719429051,
+    "offset": 1569186680
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A01EAH1_2_interp.csv",
+    "size": 4350191,
+    "compressed": 1488620,
+    "crc": 3463861718,
+    "offset": 1570837723
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A01EFE0_1_interp.csv",
+    "size": 5324397,
+    "compressed": 1788538,
+    "crc": 3158312252,
+    "offset": 1572326429
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A01EFE0_2_interp.csv",
+    "size": 4667751,
+    "compressed": 1565171,
+    "crc": 2667359295,
+    "offset": 1574115053
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A01EFE1_1_interp.csv",
+    "size": 5721805,
+    "compressed": 1890336,
+    "crc": 2070050566,
+    "offset": 1575680310
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A01EFE1_2_interp.csv",
+    "size": 4692455,
+    "compressed": 1560411,
+    "crc": 2597745374,
+    "offset": 1577570732
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A02EAH0_1_interp.csv",
+    "size": 4828868,
+    "compressed": 1684050,
+    "crc": 992881092,
+    "offset": 1587528917
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A02EAH0_2_interp.csv",
+    "size": 5522474,
+    "compressed": 1885253,
+    "crc": 996583105,
+    "offset": 1589213053
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A02EAH1_1_interp.csv",
+    "size": 4728250,
+    "compressed": 1627693,
+    "crc": 4052628919,
+    "offset": 1591098392
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A02EAH1_2_interp.csv",
+    "size": 3759035,
+    "compressed": 1326751,
+    "crc": 930123259,
+    "offset": 1592726171
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A02EFE0_1_interp.csv",
+    "size": 3397655,
+    "compressed": 1154955,
+    "crc": 1415441848,
+    "offset": 1594053008
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A02EFE0_2_interp.csv",
+    "size": 3656259,
+    "compressed": 1235855,
+    "crc": 2979053538,
+    "offset": 1595208049
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A02EFE1_1_interp.csv",
+    "size": 3151849,
+    "compressed": 1098539,
+    "crc": 659767779,
+    "offset": 1596443990
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A02EFE1_2_interp.csv",
+    "size": 3341710,
+    "compressed": 1171368,
+    "crc": 538852689,
+    "offset": 1597542615
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A03EAH0_1_interp.csv",
+    "size": 5053607,
+    "compressed": 1733196,
+    "crc": 2992489255,
+    "offset": 1603613055
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A03EAH0_2_interp.csv",
+    "size": 5591608,
+    "compressed": 1920574,
+    "crc": 862542979,
+    "offset": 1605346337
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A03EAH1_1_interp.csv",
+    "size": 5781381,
+    "compressed": 1989695,
+    "crc": 2555507412,
+    "offset": 1607266997
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A03EAH1_2_interp.csv",
+    "size": 5076991,
+    "compressed": 1743555,
+    "crc": 3236472402,
+    "offset": 1609256778
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A03EFE0_1_interp.csv",
+    "size": 4507759,
+    "compressed": 1497553,
+    "crc": 3640439354,
+    "offset": 1611000419
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A03EFE0_2_interp.csv",
+    "size": 3557312,
+    "compressed": 1178848,
+    "crc": 3642725201,
+    "offset": 1612498058
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A03EFE1_1_interp.csv",
+    "size": 4284080,
+    "compressed": 1445919,
+    "crc": 3629003625,
+    "offset": 1613676992
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A03EFE1_2_interp.csv",
+    "size": 3932951,
+    "compressed": 1334946,
+    "crc": 3502032100,
+    "offset": 1615122997
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A04EAH0_1_interp.csv",
+    "size": 4656420,
+    "compressed": 1648743,
+    "crc": 1667529356,
+    "offset": 1623119424
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A04EAH0_2_interp.csv",
+    "size": 4656155,
+    "compressed": 1654743,
+    "crc": 144683161,
+    "offset": 1624768253
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A04EAH1_1_interp.csv",
+    "size": 4589634,
+    "compressed": 1618574,
+    "crc": 3004073872,
+    "offset": 1626423082
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A04EAH1_2_interp.csv",
+    "size": 4403451,
+    "compressed": 1543618,
+    "crc": 2833090003,
+    "offset": 1628041742
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A04EFE0_1_interp.csv",
+    "size": 3728778,
+    "compressed": 1279700,
+    "crc": 1132614075,
+    "offset": 1629585446
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A04EFE0_2_interp.csv",
+    "size": 3928271,
+    "compressed": 1354539,
+    "crc": 2747365278,
+    "offset": 1630865232
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A04EFE1_1_interp.csv",
+    "size": 4252035,
+    "compressed": 1487500,
+    "crc": 2219465790,
+    "offset": 1632219857
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A04EFE1_2_interp.csv",
+    "size": 3372428,
+    "compressed": 1179765,
+    "crc": 3638583766,
+    "offset": 1633707443
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A05EAH0_1_interp.csv",
+    "size": 3736200,
+    "compressed": 1324343,
+    "crc": 2587069184,
+    "offset": 1642367235
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A05EAH0_2_interp.csv",
+    "size": 4574814,
+    "compressed": 1591408,
+    "crc": 463179843,
+    "offset": 1643691664
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A05EAH1_1_interp.csv",
+    "size": 4682302,
+    "compressed": 1618274,
+    "crc": 1153057389,
+    "offset": 1645283158
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A05EAH1_2_interp.csv",
+    "size": 4263807,
+    "compressed": 1477835,
+    "crc": 1252161583,
+    "offset": 1646901518
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A05EFE0_1_interp.csv",
+    "size": 3507315,
+    "compressed": 1181112,
+    "crc": 2607101444,
+    "offset": 1648379439
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A05EFE0_2_interp.csv",
+    "size": 3855667,
+    "compressed": 1277629,
+    "crc": 1282945391,
+    "offset": 1649560637
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A05EFE1_1_interp.csv",
+    "size": 4075945,
+    "compressed": 1366380,
+    "crc": 2147797029,
+    "offset": 1650838352
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A05EFE1_2_interp.csv",
+    "size": 3514011,
+    "compressed": 1202480,
+    "crc": 3748019355,
+    "offset": 1652204818
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A06EAH0_1_interp.csv",
+    "size": 10850754,
+    "compressed": 3159539,
+    "crc": 1688564857,
+    "offset": 1661492466
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A06EAH0_2_interp.csv",
+    "size": 5008482,
+    "compressed": 1766139,
+    "crc": 1227969714,
+    "offset": 1664652091
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A06EAH1_1_interp.csv",
+    "size": 10999559,
+    "compressed": 3377580,
+    "crc": 2737965071,
+    "offset": 1666418316
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A06EAH1_2_interp.csv",
+    "size": 9850836,
+    "compressed": 3103327,
+    "crc": 4142381679,
+    "offset": 1669795982
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A06EFE0_1_interp.csv",
+    "size": 7564990,
+    "compressed": 2417449,
+    "crc": 2557970935,
+    "offset": 1672899395
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A06EFE0_2_interp.csv",
+    "size": 3346874,
+    "compressed": 1143717,
+    "crc": 267034031,
+    "offset": 1675316930
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A06EFE1_1_interp.csv",
+    "size": 7554158,
+    "compressed": 2492406,
+    "crc": 3896956919,
+    "offset": 1676460733
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A06EFE1_2_interp.csv",
+    "size": 7231119,
+    "compressed": 2368949,
+    "crc": 2368584061,
+    "offset": 1678953225
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A07EAH0_1_interp.csv",
+    "size": 4929185,
+    "compressed": 1741425,
+    "crc": 2215349277,
+    "offset": 1695578418
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A07EAH0_2_interp.csv",
+    "size": 4860674,
+    "compressed": 1706034,
+    "crc": 1146015927,
+    "offset": 1697319929
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A07EAH1_1_interp.csv",
+    "size": 29898836,
+    "compressed": 3613326,
+    "crc": 2546218845,
+    "offset": 1699026049
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A07EAH1_2_interp.csv",
+    "size": 29358396,
+    "compressed": 3612718,
+    "crc": 2629940371,
+    "offset": 1702639461
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A07EFE0_1_interp.csv",
+    "size": 4768478,
+    "compressed": 1618008,
+    "crc": 1985750062,
+    "offset": 1706252265
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A07EFE0_2_interp.csv",
+    "size": 4673908,
+    "compressed": 1606398,
+    "crc": 428000168,
+    "offset": 1707870359
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A07EFE1_1_interp.csv",
+    "size": 14165222,
+    "compressed": 3061985,
+    "crc": 3712807380,
+    "offset": 1709476843
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A07EFE1_2_interp.csv",
+    "size": 13608813,
+    "compressed": 3062772,
+    "crc": 2153035737,
+    "offset": 1712538914
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A08EAH0_1_interp.csv",
+    "size": 19538980,
+    "compressed": 4182777,
+    "crc": 2212669023,
+    "offset": 1732492436
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A08EAH0_2_interp.csv",
+    "size": 17622272,
+    "compressed": 3752913,
+    "crc": 1181367981,
+    "offset": 1736675299
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A08EAH1_1_interp.csv",
+    "size": 20791362,
+    "compressed": 4361369,
+    "crc": 1659855654,
+    "offset": 1740428298
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A08EAH1_2_interp.csv",
+    "size": 20759546,
+    "compressed": 4466255,
+    "crc": 1596316924,
+    "offset": 1744789753
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A08EFE0_1_interp.csv",
+    "size": 10159035,
+    "compressed": 2854031,
+    "crc": 2537808073,
+    "offset": 1749256094
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A08EFE0_2_interp.csv",
+    "size": 9845197,
+    "compressed": 2720200,
+    "crc": 2314235848,
+    "offset": 1752110211
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A08EFE1_1_interp.csv",
+    "size": 12681419,
+    "compressed": 3352777,
+    "crc": 1567528386,
+    "offset": 1754830497
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A08EFE1_2_interp.csv",
+    "size": 13898557,
+    "compressed": 3753049,
+    "crc": 4243177517,
+    "offset": 1758183360
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A09EAH0_1_interp.csv",
+    "size": 42999494,
+    "compressed": 4747221,
+    "crc": 2948049203,
+    "offset": 1776312834
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A09EAH0_2_interp.csv",
+    "size": 39387201,
+    "compressed": 4420710,
+    "crc": 790438707,
+    "offset": 1781060141
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A09EAH1_1_interp.csv",
+    "size": 5496005,
+    "compressed": 1948834,
+    "crc": 4236127991,
+    "offset": 1785480937
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A09EAH1_2_interp.csv",
+    "size": 38602537,
+    "compressed": 4344854,
+    "crc": 3381154061,
+    "offset": 1787429857
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A09EFE0_1_interp.csv",
+    "size": 21316603,
+    "compressed": 3311758,
+    "crc": 2957030914,
+    "offset": 1791774797
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A09EFE0_2_interp.csv",
+    "size": 23052262,
+    "compressed": 3362702,
+    "crc": 4101513963,
+    "offset": 1795086641
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A09EFE1_1_interp.csv",
+    "size": 15029901,
+    "compressed": 2824477,
+    "crc": 435762663,
+    "offset": 1798449429
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A09EFE1_2_interp.csv",
+    "size": 17036195,
+    "compressed": 2964212,
+    "crc": 1956608438,
+    "offset": 1801273992
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A10EAH0_1_interp.csv",
+    "size": 11195203,
+    "compressed": 2921770,
+    "crc": 1930011203,
+    "offset": 1823637921
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A10EAH0_2_interp.csv",
+    "size": 5676388,
+    "compressed": 1991433,
+    "crc": 1679234383,
+    "offset": 1826559777
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A10EAH1_1_interp.csv",
+    "size": 8833599,
+    "compressed": 2645445,
+    "crc": 3213607582,
+    "offset": 1828551296
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A10EAH1_2_interp.csv",
+    "size": 8505795,
+    "compressed": 2591916,
+    "crc": 3482423781,
+    "offset": 1831196827
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A10EFE0_1_interp.csv",
+    "size": 12757922,
+    "compressed": 3298477,
+    "crc": 3890593652,
+    "offset": 1833788829
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A10EFE0_2_interp.csv",
+    "size": 10927848,
+    "compressed": 2816952,
+    "crc": 3059536156,
+    "offset": 1837087392
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A10EFE1_1_interp.csv",
+    "size": 11751545,
+    "compressed": 3003513,
+    "crc": 2886056802,
+    "offset": 1839904430
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/A/A10EFE1_2_interp.csv",
+    "size": 13219156,
+    "compressed": 3175293,
+    "crc": 3480355713,
+    "offset": 1842908029
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B01EAH0_1_interp.csv",
+    "size": 5608934,
+    "compressed": 1947318,
+    "crc": 589059712,
+    "offset": 1857919515
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B01EAH0_2_interp.csv",
+    "size": 5117874,
+    "compressed": 1776608,
+    "crc": 155917400,
+    "offset": 1859866919
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B01EAH1_1_interp.csv",
+    "size": 6469420,
+    "compressed": 2201642,
+    "crc": 1926904689,
+    "offset": 1861643613
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B01EAH1_2_interp.csv",
+    "size": 6438826,
+    "compressed": 2210826,
+    "crc": 3833973078,
+    "offset": 1863845341
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B01EFE0_1_interp.csv",
+    "size": 4032995,
+    "compressed": 1333821,
+    "crc": 1931233595,
+    "offset": 1866056253
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B01EFE0_2_interp.csv",
+    "size": 4542588,
+    "compressed": 1523829,
+    "crc": 3970759137,
+    "offset": 1867390160
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B01EFE1_1_interp.csv",
+    "size": 6167486,
+    "compressed": 2096133,
+    "crc": 3863564840,
+    "offset": 1868914075
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B01EFE1_2_interp.csv",
+    "size": 5540997,
+    "compressed": 1881556,
+    "crc": 1800180381,
+    "offset": 1871010294
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B02EAH0_1_interp.csv",
+    "size": 7483853,
+    "compressed": 2647594,
+    "crc": 4180614188,
+    "offset": 1881839446
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B02EAH0_2_interp.csv",
+    "size": 7701506,
+    "compressed": 2704242,
+    "crc": 3038050855,
+    "offset": 1884487126
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B02EAH1_1_interp.csv",
+    "size": 5925959,
+    "compressed": 2105922,
+    "crc": 2956223017,
+    "offset": 1887191454
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B02EAH1_2_interp.csv",
+    "size": 6070637,
+    "compressed": 2136248,
+    "crc": 2384883817,
+    "offset": 1889297462
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B02EFE0_1_interp.csv",
+    "size": 6559409,
+    "compressed": 2163441,
+    "crc": 376079816,
+    "offset": 1891433796
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B02EFE0_2_interp.csv",
+    "size": 6409487,
+    "compressed": 2102697,
+    "crc": 2832713838,
+    "offset": 1893597323
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B02EFE1_1_interp.csv",
+    "size": 5109361,
+    "compressed": 1760295,
+    "crc": 3425666644,
+    "offset": 1895700106
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B02EFE1_2_interp.csv",
+    "size": 5224408,
+    "compressed": 1829448,
+    "crc": 3439534176,
+    "offset": 1897460487
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B03EAH0_1_interp.csv",
+    "size": 2714893,
+    "compressed": 949718,
+    "crc": 3702052143,
+    "offset": 1909356673
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B03EAH0_2_interp.csv",
+    "size": 2964329,
+    "compressed": 1026465,
+    "crc": 1879613058,
+    "offset": 1910306477
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B03EAH1_1_interp.csv",
+    "size": 2902644,
+    "compressed": 977223,
+    "crc": 4028981840,
+    "offset": 1911333028
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B03EAH1_2_interp.csv",
+    "size": 2687094,
+    "compressed": 941128,
+    "crc": 977375643,
+    "offset": 1912310337
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B03EFE0_1_interp.csv",
+    "size": 1935395,
+    "compressed": 650261,
+    "crc": 3885558295,
+    "offset": 1913251551
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B03EFE0_2_interp.csv",
+    "size": 2099408,
+    "compressed": 694548,
+    "crc": 4037427073,
+    "offset": 1913901898
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B03EFE1_1_interp.csv",
+    "size": 1891511,
+    "compressed": 649138,
+    "crc": 908746052,
+    "offset": 1914596532
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B03EFE1_2_interp.csv",
+    "size": 1729800,
+    "compressed": 606741,
+    "crc": 1900603812,
+    "offset": 1915245756
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B04EAH0_1_interp.csv",
+    "size": 4202080,
+    "compressed": 1453278,
+    "crc": 4085072092,
+    "offset": 1921927430
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B04EAH0_2_interp.csv",
+    "size": 3947414,
+    "compressed": 1339431,
+    "crc": 1149011748,
+    "offset": 1923380794
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B04EAH1_1_interp.csv",
+    "size": 3848408,
+    "compressed": 1317560,
+    "crc": 715573192,
+    "offset": 1924720311
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B04EAH1_2_interp.csv",
+    "size": 2963800,
+    "compressed": 1027233,
+    "crc": 3782084314,
+    "offset": 1926037957
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B04EFE0_1_interp.csv",
+    "size": 2250615,
+    "compressed": 740180,
+    "crc": 661135739,
+    "offset": 1927065276
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B04EFE0_2_interp.csv",
+    "size": 2508864,
+    "compressed": 823885,
+    "crc": 3161367168,
+    "offset": 1927805542
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B04EFE1_1_interp.csv",
+    "size": 2649538,
+    "compressed": 873519,
+    "crc": 4171308313,
+    "offset": 1928629513
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B04EFE1_2_interp.csv",
+    "size": 2636915,
+    "compressed": 867817,
+    "crc": 2862016107,
+    "offset": 1929503118
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B05EAH0_1_interp.csv",
+    "size": 1660808,
+    "compressed": 606433,
+    "crc": 4262605895,
+    "offset": 1935654220
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B05EAH0_2_interp.csv",
+    "size": 2224820,
+    "compressed": 786651,
+    "crc": 2214547108,
+    "offset": 1936260739
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B05EAH1_1_interp.csv",
+    "size": 2496551,
+    "compressed": 893145,
+    "crc": 578758410,
+    "offset": 1937047476
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B05EAH1_2_interp.csv",
+    "size": 1718250,
+    "compressed": 618937,
+    "crc": 1369312636,
+    "offset": 1937940707
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B05EFE0_1_interp.csv",
+    "size": 1231455,
+    "compressed": 424031,
+    "crc": 2885392070,
+    "offset": 1938559730
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B05EFE0_2_interp.csv",
+    "size": 1309234,
+    "compressed": 447170,
+    "crc": 1515987173,
+    "offset": 1938983847
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B05EFE1_1_interp.csv",
+    "size": 1293975,
+    "compressed": 454602,
+    "crc": 1809450661,
+    "offset": 1939431103
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/B/B05EFE1_2_interp.csv",
+    "size": 1263098,
+    "compressed": 447150,
+    "crc": 3408627737,
+    "offset": 1939885791
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C01EAH0_1_interp.csv",
+    "size": 4441128,
+    "compressed": 1553556,
+    "crc": 3424185762,
+    "offset": 1943956728
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C01EAH0_2_interp.csv",
+    "size": 4223910,
+    "compressed": 1471389,
+    "crc": 68729434,
+    "offset": 1945510370
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C01EAH1_1_interp.csv",
+    "size": 4515077,
+    "compressed": 1567906,
+    "crc": 1660062161,
+    "offset": 1946981845
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C01EAH1_2_interp.csv",
+    "size": 3333880,
+    "compressed": 1166794,
+    "crc": 3773665795,
+    "offset": 1948549837
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C01EFE0_1_interp.csv",
+    "size": 4280786,
+    "compressed": 1422722,
+    "crc": 2637768916,
+    "offset": 1949716717
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C01EFE0_2_interp.csv",
+    "size": 3791988,
+    "compressed": 1277994,
+    "crc": 1435593618,
+    "offset": 1951139525
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C01EFE1_1_interp.csv",
+    "size": 2865286,
+    "compressed": 973139,
+    "crc": 2619505492,
+    "offset": 1952417605
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C01EFE1_2_interp.csv",
+    "size": 3290915,
+    "compressed": 1125822,
+    "crc": 3387598264,
+    "offset": 1953390830
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C02EAH0_1_interp.csv",
+    "size": 2060730,
+    "compressed": 735707,
+    "crc": 2534717547,
+    "offset": 1963373051
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C02EAH0_2_interp.csv",
+    "size": 2035874,
+    "compressed": 717757,
+    "crc": 2350159698,
+    "offset": 1964108844
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C02EAH1_1_interp.csv",
+    "size": 1820674,
+    "compressed": 634151,
+    "crc": 487604884,
+    "offset": 1964826687
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C02EAH1_2_interp.csv",
+    "size": 1750883,
+    "compressed": 607914,
+    "crc": 2444274666,
+    "offset": 1965460924
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C02EFE0_1_interp.csv",
+    "size": 1722598,
+    "compressed": 594783,
+    "crc": 2134595764,
+    "offset": 1966068924
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C02EFE0_2_interp.csv",
+    "size": 1805241,
+    "compressed": 612549,
+    "crc": 1558333832,
+    "offset": 1966663793
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C02EFE1_1_interp.csv",
+    "size": 1847503,
+    "compressed": 639031,
+    "crc": 2516010292,
+    "offset": 1967276428
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C02EFE1_2_interp.csv",
+    "size": 1666091,
+    "compressed": 576327,
+    "crc": 3768814728,
+    "offset": 1967915545
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C03EAH0_1_interp.csv",
+    "size": 1797973,
+    "compressed": 656393,
+    "crc": 2197952142,
+    "offset": 1973460645
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C03EAH0_2_interp.csv",
+    "size": 3224115,
+    "compressed": 1123102,
+    "crc": 3467558201,
+    "offset": 1974117124
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C03EAH1_1_interp.csv",
+    "size": 3857487,
+    "compressed": 1345646,
+    "crc": 744576141,
+    "offset": 1975240312
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C03EAH1_2_interp.csv",
+    "size": 2448821,
+    "compressed": 878833,
+    "crc": 728679416,
+    "offset": 1976586044
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C03EFE0_1_interp.csv",
+    "size": 1685799,
+    "compressed": 581194,
+    "crc": 103785379,
+    "offset": 1977464963
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C03EFE0_2_interp.csv",
+    "size": 2604924,
+    "compressed": 859455,
+    "crc": 591525085,
+    "offset": 1978046243
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C03EFE1_1_interp.csv",
+    "size": 2580863,
+    "compressed": 871631,
+    "crc": 1202121834,
+    "offset": 1978905784
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C03EFE1_2_interp.csv",
+    "size": 1771925,
+    "compressed": 624242,
+    "crc": 2547588827,
+    "offset": 1979777501
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C04EAH0_1_interp.csv",
+    "size": 2011610,
+    "compressed": 705959,
+    "crc": 1976575119,
+    "offset": 1985222344
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C04EAH0_2_interp.csv",
+    "size": 2445096,
+    "compressed": 851197,
+    "crc": 3895654175,
+    "offset": 1985928389
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C04EAH1_1_interp.csv",
+    "size": 1944104,
+    "compressed": 678077,
+    "crc": 493688677,
+    "offset": 1986779672
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C04EAH1_2_interp.csv",
+    "size": 1717959,
+    "compressed": 598783,
+    "crc": 555409309,
+    "offset": 1987457835
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C04EFE0_1_interp.csv",
+    "size": 1747170,
+    "compressed": 590167,
+    "crc": 8373635,
+    "offset": 1988056704
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C04EFE0_2_interp.csv",
+    "size": 2001436,
+    "compressed": 663200,
+    "crc": 133647983,
+    "offset": 1988646957
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C04EFE1_1_interp.csv",
+    "size": 1468521,
+    "compressed": 502822,
+    "crc": 1289290466,
+    "offset": 1989310243
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C04EFE1_2_interp.csv",
+    "size": 1565166,
+    "compressed": 532126,
+    "crc": 2436079083,
+    "offset": 1989813151
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C05EAH0_1_interp.csv",
+    "size": 2787018,
+    "compressed": 961366,
+    "crc": 3763940500,
+    "offset": 1996939835
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C05EAH0_2_interp.csv",
+    "size": 2943029,
+    "compressed": 1003622,
+    "crc": 254832458,
+    "offset": 1997901287
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C05EAH1_1_interp.csv",
+    "size": 3109425,
+    "compressed": 1060065,
+    "crc": 2810956773,
+    "offset": 1998904995
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C05EAH1_2_interp.csv",
+    "size": 2206501,
+    "compressed": 760735,
+    "crc": 884307541,
+    "offset": 1999965146
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C05EFE0_1_interp.csv",
+    "size": 2130774,
+    "compressed": 703373,
+    "crc": 2753056584,
+    "offset": 2000725967
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C05EFE0_2_interp.csv",
+    "size": 3819083,
+    "compressed": 1258171,
+    "crc": 4094695623,
+    "offset": 2001429426
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C05EFE1_1_interp.csv",
+    "size": 2361422,
+    "compressed": 791371,
+    "crc": 2618230308,
+    "offset": 2002687683
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/C/C05EFE1_2_interp.csv",
+    "size": 2135137,
+    "compressed": 735541,
+    "crc": 1521105662,
+    "offset": 2003479140
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D01EAH0_1_interp.csv",
+    "size": 11232105,
+    "compressed": 2938320,
+    "crc": 4042896396,
+    "offset": 2011308284
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D01EAH0_2_interp.csv",
+    "size": 16263113,
+    "compressed": 3933053,
+    "crc": 1869142930,
+    "offset": 2014246690
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D01EAH1_1_interp.csv",
+    "size": 8695807,
+    "compressed": 2580511,
+    "crc": 1388536681,
+    "offset": 2018179829
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D01EAH1_2_interp.csv",
+    "size": 8505795,
+    "compressed": 2591915,
+    "crc": 3935928066,
+    "offset": 2020760426
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D01EFE0_1_interp.csv",
+    "size": 12891013,
+    "compressed": 3372442,
+    "crc": 644163151,
+    "offset": 2023352427
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D01EFE0_2_interp.csv",
+    "size": 10927848,
+    "compressed": 2816746,
+    "crc": 3966700181,
+    "offset": 2026724955
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D01EFE1_1_interp.csv",
+    "size": 11751545,
+    "compressed": 3003522,
+    "crc": 1800704192,
+    "offset": 2029541787
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D01EFE1_2_interp.csv",
+    "size": 13219159,
+    "compressed": 3175313,
+    "crc": 147008191,
+    "offset": 2032545395
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D02EAH0_1_interp.csv",
+    "size": 7424011,
+    "compressed": 2306152,
+    "crc": 1940297463,
+    "offset": 2048612355
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D02EAH0_2_interp.csv",
+    "size": 6149642,
+    "compressed": 1942542,
+    "crc": 162682568,
+    "offset": 2050918593
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D02EAH1_1_interp.csv",
+    "size": 5640402,
+    "compressed": 1771514,
+    "crc": 1841474428,
+    "offset": 2052861221
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D02EAH1_2_interp.csv",
+    "size": 6383134,
+    "compressed": 1970788,
+    "crc": 3284374901,
+    "offset": 2054632821
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D02EFE0_1_interp.csv",
+    "size": 6229080,
+    "compressed": 1936085,
+    "crc": 2271102619,
+    "offset": 2056603695
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D02EFE0_2_interp.csv",
+    "size": 6080622,
+    "compressed": 1878195,
+    "crc": 1356320423,
+    "offset": 2058539866
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D02EFE1_1_interp.csv",
+    "size": 5309696,
+    "compressed": 1707399,
+    "crc": 3539919644,
+    "offset": 2060418147
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D02EFE1_2_interp.csv",
+    "size": 5242913,
+    "compressed": 1714768,
+    "crc": 3475816501,
+    "offset": 2062125632
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D03EAH0_1_interp.csv",
+    "size": 15006796,
+    "compressed": 3847764,
+    "crc": 2166423100,
+    "offset": 2075655248
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D03EAH0_2_interp.csv",
+    "size": 12316142,
+    "compressed": 3024453,
+    "crc": 3028202316,
+    "offset": 2079503098
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D03EAH1_1_interp.csv",
+    "size": 10598976,
+    "compressed": 2816739,
+    "crc": 1195927736,
+    "offset": 2082527637
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D03EAH1_2_interp.csv",
+    "size": 11328604,
+    "compressed": 2899357,
+    "crc": 1431208074,
+    "offset": 2085344462
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D03EFE0_1_interp.csv",
+    "size": 8589833,
+    "compressed": 2351421,
+    "crc": 611596569,
+    "offset": 2088243905
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D03EFE0_2_interp.csv",
+    "size": 6862165,
+    "compressed": 1993188,
+    "crc": 2373972120,
+    "offset": 2090595412
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D03EFE1_1_interp.csv",
+    "size": 2997946,
+    "compressed": 1039576,
+    "crc": 404403180,
+    "offset": 2092588686
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D03EFE1_2_interp.csv",
+    "size": 6738751,
+    "compressed": 1941749,
+    "crc": 1531382181,
+    "offset": 2093628348
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D04EAH0_1_interp.csv",
+    "size": 1861229,
+    "compressed": 656536,
+    "crc": 2516477938,
+    "offset": 2107225592
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D04EAH0_2_interp.csv",
+    "size": 2542197,
+    "compressed": 888737,
+    "crc": 845005703,
+    "offset": 2107882214
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D04EAH1_1_interp.csv",
+    "size": 2922335,
+    "compressed": 992374,
+    "crc": 1656066458,
+    "offset": 2108771037
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D04EAH1_2_interp.csv",
+    "size": 2230548,
+    "compressed": 755976,
+    "crc": 1630780800,
+    "offset": 2109763497
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D04EFE0_1_interp.csv",
+    "size": 1342048,
+    "compressed": 466216,
+    "crc": 3292706023,
+    "offset": 2110519559
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D04EFE0_2_interp.csv",
+    "size": 1622100,
+    "compressed": 547560,
+    "crc": 2631507486,
+    "offset": 2110985861
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D04EFE1_1_interp.csv",
+    "size": 1417295,
+    "compressed": 478829,
+    "crc": 2285400608,
+    "offset": 2111533507
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D04EFE1_2_interp.csv",
+    "size": 1293367,
+    "compressed": 439979,
+    "crc": 1296568485,
+    "offset": 2112012422
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D05EAH0_1_interp.csv",
+    "size": 1847891,
+    "compressed": 639080,
+    "crc": 3634669530,
+    "offset": 2117815815
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D05EAH0_2_interp.csv",
+    "size": 1918646,
+    "compressed": 657692,
+    "crc": 3878577636,
+    "offset": 2118454981
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D05EAH1_1_interp.csv",
+    "size": 1610951,
+    "compressed": 562697,
+    "crc": 1741344439,
+    "offset": 2119112759
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D05EAH1_2_interp.csv",
+    "size": 1393254,
+    "compressed": 477100,
+    "crc": 1219505470,
+    "offset": 2119675542
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D05EFE0_1_interp.csv",
+    "size": 1340805,
+    "compressed": 454244,
+    "crc": 892960277,
+    "offset": 2120152728
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D05EFE0_2_interp.csv",
+    "size": 1417950,
+    "compressed": 479773,
+    "crc": 3379141479,
+    "offset": 2120607058
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D05EFE1_1_interp.csv",
+    "size": 1418135,
+    "compressed": 477637,
+    "crc": 2875604938,
+    "offset": 2121086917
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/D/D05EFE1_2_interp.csv",
+    "size": 1195748,
+    "compressed": 409039,
+    "crc": 3150574012,
+    "offset": 2121564640
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E01EAH0_1_interp.csv",
+    "size": 1807517,
+    "compressed": 638811,
+    "crc": 3224999060,
+    "offset": 2127177123
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E01EAH0_2_interp.csv",
+    "size": 2399044,
+    "compressed": 838816,
+    "crc": 1367129511,
+    "offset": 2127816020
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E01EAH1_1_interp.csv",
+    "size": 2307264,
+    "compressed": 817720,
+    "crc": 3256256117,
+    "offset": 2128654922
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E01EAH1_2_interp.csv",
+    "size": 1647946,
+    "compressed": 591228,
+    "crc": 1903749792,
+    "offset": 2129472728
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E01EFE0_1_interp.csv",
+    "size": 1327338,
+    "compressed": 451740,
+    "crc": 2145027091,
+    "offset": 2130064042
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E01EFE0_2_interp.csv",
+    "size": 1524591,
+    "compressed": 519053,
+    "crc": 1622869472,
+    "offset": 2130515868
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E01EFE1_1_interp.csv",
+    "size": 2256253,
+    "compressed": 787234,
+    "crc": 1938028643,
+    "offset": 2131035007
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E01EFE1_2_interp.csv",
+    "size": 1679242,
+    "compressed": 596414,
+    "crc": 1065099697,
+    "offset": 2131822327
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E02EAH0_1_interp.csv",
+    "size": 1757076,
+    "compressed": 630993,
+    "crc": 3744325458,
+    "offset": 2138980354
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E02EAH0_2_interp.csv",
+    "size": 1978010,
+    "compressed": 700692,
+    "crc": 171064176,
+    "offset": 2139611433
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E02EAH1_1_interp.csv",
+    "size": 1734595,
+    "compressed": 609786,
+    "crc": 4129635625,
+    "offset": 2140312211
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E02EAH1_2_interp.csv",
+    "size": 1678778,
+    "compressed": 588572,
+    "crc": 712371673,
+    "offset": 2140922083
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E02EFE0_1_interp.csv",
+    "size": 1318203,
+    "compressed": 447448,
+    "crc": 3497945972,
+    "offset": 2141510741
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E02EFE0_2_interp.csv",
+    "size": 1898356,
+    "compressed": 628491,
+    "crc": 2516862435,
+    "offset": 2141958275
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E02EFE1_1_interp.csv",
+    "size": 2024896,
+    "compressed": 681957,
+    "crc": 2185939321,
+    "offset": 2142586852
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E02EFE1_2_interp.csv",
+    "size": 1516650,
+    "compressed": 521042,
+    "crc": 3133077893,
+    "offset": 2143268895
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E03EAH0_1_interp.csv",
+    "size": 2032701,
+    "compressed": 714590,
+    "crc": 792518893,
+    "offset": 2148498008
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E03EAH0_2_interp.csv",
+    "size": 2697042,
+    "compressed": 943332,
+    "crc": 1063916393,
+    "offset": 2149212684
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E03EAH1_1_interp.csv",
+    "size": 2855300,
+    "compressed": 1001432,
+    "crc": 1003711697,
+    "offset": 2150156102
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E03EAH1_2_interp.csv",
+    "size": 2285773,
+    "compressed": 795075,
+    "crc": 3667479223,
+    "offset": 2151157620
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E03EFE0_1_interp.csv",
+    "size": 1745428,
+    "compressed": 600513,
+    "crc": 947290858,
+    "offset": 2151952781
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E03EFE0_2_interp.csv",
+    "size": 1780041,
+    "compressed": 600868,
+    "crc": 2189155867,
+    "offset": 2152553380
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E03EFE1_1_interp.csv",
+    "size": 1570812,
+    "compressed": 539712,
+    "crc": 1437386161,
+    "offset": 2153154334
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E03EFE1_2_interp.csv",
+    "size": 1399430,
+    "compressed": 477253,
+    "crc": 4164400299,
+    "offset": 2153694132
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E04EAH0_1_interp.csv",
+    "size": 3119265,
+    "compressed": 1109847,
+    "crc": 418277922,
+    "offset": 2160079552
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E04EAH0_2_interp.csv",
+    "size": 3353853,
+    "compressed": 1171866,
+    "crc": 1649892609,
+    "offset": 2161189485
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E04EAH1_1_interp.csv",
+    "size": 3143389,
+    "compressed": 1082042,
+    "crc": 1483909470,
+    "offset": 2162361437
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E04EAH1_2_interp.csv",
+    "size": 2328073,
+    "compressed": 809435,
+    "crc": 3748197117,
+    "offset": 2163443565
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E04EFE0_1_interp.csv",
+    "size": 2168561,
+    "compressed": 739342,
+    "crc": 3617856699,
+    "offset": 2164253086
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E04EFE0_2_interp.csv",
+    "size": 2768592,
+    "compressed": 924913,
+    "crc": 362486645,
+    "offset": 2164992514
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E04EFE1_1_interp.csv",
+    "size": 2263957,
+    "compressed": 771856,
+    "crc": 2539749558,
+    "offset": 2165917513
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E04EFE1_2_interp.csv",
+    "size": 2420735,
+    "compressed": 828606,
+    "crc": 3478881956,
+    "offset": 2166689455
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E05EAH0_1_interp.csv",
+    "size": 2707965,
+    "compressed": 942499,
+    "crc": 207434723,
+    "offset": 2173298534
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E05EAH0_2_interp.csv",
+    "size": 4421940,
+    "compressed": 1531040,
+    "crc": 2129284478,
+    "offset": 2174241119
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E05EAH1_1_interp.csv",
+    "size": 3211214,
+    "compressed": 1101942,
+    "crc": 4044615429,
+    "offset": 2175772245
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E05EAH1_2_interp.csv",
+    "size": 2137522,
+    "compressed": 752528,
+    "crc": 1707426413,
+    "offset": 2176874273
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E05EFE0_1_interp.csv",
+    "size": 2729298,
+    "compressed": 888301,
+    "crc": 3248817943,
+    "offset": 2177626887
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E05EFE0_2_interp.csv",
+    "size": 3079991,
+    "compressed": 1014609,
+    "crc": 2963090830,
+    "offset": 2178515274
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E05EFE1_1_interp.csv",
+    "size": 2257602,
+    "compressed": 768517,
+    "crc": 1696317867,
+    "offset": 2179529969
+  },
+  {
+    "name": "optical interp/rigid_bodies/upper/E/E05EFE1_2_interp.csv",
+    "size": 1810067,
+    "compressed": 622419,
+    "crc": 483997051,
+    "offset": 2180298572
+  }
+]

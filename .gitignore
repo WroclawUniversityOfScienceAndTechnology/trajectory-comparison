@@ -3,6 +3,7 @@
 # Edit at https://www.gitignore.io/?templates=c,c++,cmake,ninja,assembler
 
 build/
+out/
 
 ### Assembler ###
 *.exe

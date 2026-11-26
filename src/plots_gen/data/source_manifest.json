@@ -1,0 +1,1098 @@
+{
+  "sources": [
+    {
+      "source": "study/Reproducibility/outputs/figure_trial_scores.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/figure_trial_scores.csv",
+      "sha256": "10cecd387efee609fd32d764c61acad6f4d2c87a8fb3ce8eb21fe27462f86c83",
+      "bytes": 485647
+    },
+    {
+      "source": "study/Reproducibility/outputs/reference_condition_separation.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/reference_condition_separation.csv",
+      "sha256": "e93dca3c6c87b9969f1fa873b60bb05302673c8c6972899b611bc21912496a3a",
+      "bytes": 4263803
+    },
+    {
+      "source": "study/Reproducibility/outputs/perturbation_ranking_summary.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/perturbation_ranking_summary.csv",
+      "sha256": "c86ba9c4415771b9c703615ffc4d7e0bd0fce2a8a66700f42c78d38089e480b2",
+      "bytes": 11466
+    },
+    {
+      "source": "study/Reproducibility/outputs/phytmo_participant_paired_changes.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/phytmo_participant_paired_changes.csv",
+      "sha256": "647f83a1b25a8b4606edc6092590da222d5f93f1d4d916d6bf869c5473a0cd2f",
+      "bytes": 693564
+    },
+    {
+      "source": "study/Reproducibility/outputs/phytmo_participant_summary.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/phytmo_participant_summary.csv",
+      "sha256": "e7ebe9f54b6e8919dadfb6d10786565a91effa001d8fd3a3d93606c7bb5c56d2",
+      "bytes": 133622
+    },
+    {
+      "source": "study/Reproducibility/outputs/input_manifest.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/input_manifest.csv",
+      "sha256": "0a199011b48011c269ce8f3c7bf8b0bac32055ecc20029902e72b21e2f857829",
+      "bytes": 72930
+    },
+    {
+      "source": "study/Reproducibility/outputs/trajectory_figure_scores.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/trajectory_figure_scores.csv",
+      "sha256": "e219717e7fb7a2e7e27d7b76453b1335d8cce37e7575e2d17969f4594e177867",
+      "bytes": 2374
+    },
+    {
+      "source": "study/Reproducibility/outputs/protocol_source_provenance.json",
+      "packaged": "trajectory-comparison/src/plots_gen/data/protocol_source_provenance.json",
+      "sha256": "45eede0f42b50e64bf9d33ce8d2143a4d5813183f120a8ea61536885c6e73375",
+      "bytes": 391
+    },
+    {
+      "source": "study/Reproducibility/outputs/historical_figure_provenance.json",
+      "packaged": "trajectory-comparison/src/plots_gen/data/historical_figure_provenance.json",
+      "sha256": "6e3cf38b8302b9ac6f6342673103d6c2e31800eb29619db9a1c104e3e0ade0fd",
+      "bytes": 2158,
+      "imported_sha256": "f04d6be784488c5126593384253540c8085b5fab41378d8339fc79471ef4ca5c"
+    },
+    {
+      "source": "study/Figures/Sources/MedBand_board_photograph.png",
+      "packaged": "trajectory-comparison/src/plots_gen/data/MedBand_board_photograph.png",
+      "sha256": "f53ed095de0058d0e5189ede35c7db43a2683118a3a160ef153e0c5e2aa4f36d",
+      "bytes": 3852788
+    },
+    {
+      "source": "study/Figures/Sources/Stage2_Figure2_original.png",
+      "packaged": "trajectory-comparison/src/plots_gen/data/Stage2_Figure2_original.png",
+      "sha256": "84fbc51fd44b887ceff14e2aedb428c1e736f67acbab671a1c6c69e527b39a5b",
+      "bytes": 124487
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/008-laL-biceps-up-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/008-laL-biceps-up-ideal.csv",
+      "sha256": "1ca6c4cf6011f7b2dd29ee5ef3a07a861561132cebd2b382275ffe22aa3a2ac6",
+      "bytes": 1571
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/009-laL-biceps-up-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/009-laL-biceps-up-ideal.csv",
+      "sha256": "febc29d09ffd4eb491fe95384d9f3ba3c5c529e640c01593edfb46927de31487",
+      "bytes": 3594
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/012-laL-biceps-up-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/012-laL-biceps-up-ideal.csv",
+      "sha256": "a9a24db90999a3689a94b57ab11e19eceb6f4a962ba260ba0bf53cd352069206",
+      "bytes": 4652
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/133-laL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/133-laL-biceps-up-throw.csv",
+      "sha256": "2b0d5a646ac8938c713669132375ce812ee2d8b3128a738279d0f6bd895c4399",
+      "bytes": 2151
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/134-laL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/134-laL-biceps-up-throw.csv",
+      "sha256": "c3b70ea41063515e413f16da2d104d4f51ea9388c95807c1a87273c2ee28ec41",
+      "bytes": 1751
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/135-laL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/135-laL-biceps-up-throw.csv",
+      "sha256": "f32ca9bfd20f40747ea71f799968f324c9bb29d737c2642aac12aa2e09288053",
+      "bytes": 2031
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/136-laL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/136-laL-biceps-up-throw.csv",
+      "sha256": "a0059b9aa327fda0491ee8f5161de496282ee9a822af1c42eed41d73b8de089c",
+      "bytes": 2326
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/137-laL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/137-laL-biceps-up-throw.csv",
+      "sha256": "ad6d553f2dc475f132b8f83abcbeef0025efd4b92ec58bb4c7dcfaf2d93f5b99",
+      "bytes": 2295
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/138-laL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/138-laL-biceps-up-throw.csv",
+      "sha256": "8c2f836de6b27679d225041cb70df427751685c9b65c07c371b4ac4091874176",
+      "bytes": 1980
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/1393-laL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/1393-laL-biceps-up-elbow.csv",
+      "sha256": "3f6e693d10244cde2d71dcc9261a9f5d2a06ce0377944101ef3b2d10bea6691e",
+      "bytes": 1676
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/1394-laL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/1394-laL-biceps-up-elbow.csv",
+      "sha256": "223bfd76597ee0db0af14dc94d6b74dabfa914d0e618e3260af023826f03cf52",
+      "bytes": 1993
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/1395-laL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/1395-laL-biceps-up-elbow.csv",
+      "sha256": "8dd0303e3a2856a4b804822325e131499dddcbe3e4cc679414f3d6fb3abbaf04",
+      "bytes": 1284
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/1396-laL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/1396-laL-biceps-up-elbow.csv",
+      "sha256": "84b970d1171916f88110a6a6b3ac2a33666b7e8fd189b15b965ea54f1ffd0c91",
+      "bytes": 1218
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/1397-laL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/1397-laL-biceps-up-elbow.csv",
+      "sha256": "3c782bc65fc0f2b18731f2f2d5d5ee5af7d65f12f2c15fe058997f05d63c63ec",
+      "bytes": 1604
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/lowerleftarm/1398-laL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/lowerleftarm/1398-laL-biceps-up-elbow.csv",
+      "sha256": "ffdbd149c1a1492b935145791e264a0853bd0daa99910d1027385c1e38beea61",
+      "bytes": 1252
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/008-sp2-biceps-up-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/008-sp2-biceps-up-ideal.csv",
+      "sha256": "77ed2e7e652b9114fd2c032d743f8506241b7b794f248a8298b82cb0e640adf3",
+      "bytes": 1581
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/009-sp2-biceps-up-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/009-sp2-biceps-up-ideal.csv",
+      "sha256": "291ddcfc4c6047898a6d452c7fbdfe9bba25580ae96a037d28d82b85a5890a66",
+      "bytes": 3681
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/012-sp2-biceps-up-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/012-sp2-biceps-up-ideal.csv",
+      "sha256": "83e84be016bcdcb54d9763bd21815c9fdb0b4c028f2b45fd25a7d62dedcafd3f",
+      "bytes": 4719
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/133-sp2-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/133-sp2-biceps-up-throw.csv",
+      "sha256": "144d9c832525ad1f7893df930e1b230717e05a903fbe43f71b543af5ba8c1b46",
+      "bytes": 2010
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/134-sp2-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/134-sp2-biceps-up-throw.csv",
+      "sha256": "d69e2842825a29db552fa69f698ccb1cf1f2302649ab3528772d1fce7d819ec4",
+      "bytes": 1769
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/135-sp2-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/135-sp2-biceps-up-throw.csv",
+      "sha256": "f95f1b62884b70a803b87b6ea138994b1b3703a7ba161180f308f97a1ac1ee44",
+      "bytes": 2003
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/136-sp2-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/136-sp2-biceps-up-throw.csv",
+      "sha256": "5ef7b30bcba110fc2c872183caa7ffc93017cc67a9a374df4d06ff6a7231a8bf",
+      "bytes": 2398
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/137-sp2-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/137-sp2-biceps-up-throw.csv",
+      "sha256": "9fa1b6f69095dc369c3eb52cb49a2fdefa9d437459e06ce2cc51ecc1145833e0",
+      "bytes": 2376
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/138-sp2-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/138-sp2-biceps-up-throw.csv",
+      "sha256": "755878b1bc0d413a2638b3e0c5dd84b03ce8b18c0dc432cba2c0315824eb3dcd",
+      "bytes": 1975
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/1393-sp2-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/1393-sp2-biceps-up-elbow.csv",
+      "sha256": "ccb42fe32ba6680080237839190c0af62798fca9b1228a0e8bba789bbd046123",
+      "bytes": 1628
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/1394-sp2-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/1394-sp2-biceps-up-elbow.csv",
+      "sha256": "b03666be66fcb4e210d183384b320530354d27e16a37dc8f2fa1955c6a30b271",
+      "bytes": 2077
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/1395-sp2-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/1395-sp2-biceps-up-elbow.csv",
+      "sha256": "4d1cbd9a2831be245a43aae310e3d6e8d911ccd58453019d78b0687bc5796551",
+      "bytes": 1332
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/1396-sp2-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/1396-sp2-biceps-up-elbow.csv",
+      "sha256": "cc35e3afdf556f89b01e0edba55a90117499c66eeb22530c6f801bfefcc0bdc1",
+      "bytes": 1258
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/1397-sp2-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/1397-sp2-biceps-up-elbow.csv",
+      "sha256": "5b60140721becf94f3daee3cf82b7f8e7ba6d96185e672a2978d8d86cf69c087",
+      "bytes": 1659
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/spine/1398-sp2-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/spine/1398-sp2-biceps-up-elbow.csv",
+      "sha256": "72f1ff1bc88c6feda28c633b53571b1e04684b9fb0d6b0d10ab8b29d3fac6f37",
+      "bytes": 1250
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/008-uaL-biceps-up-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/008-uaL-biceps-up-ideal.csv",
+      "sha256": "bc082917c45a34645f0e4f2df4f4e273ab0928aa1f371f02888eb0808e63e142",
+      "bytes": 1567
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/009-uaL-biceps-up-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/009-uaL-biceps-up-ideal.csv",
+      "sha256": "443192371e3ea601475e8476c91e1469e8a665d811e491e4753b1b6659b7bed3",
+      "bytes": 3559
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/012-uaL-biceps-up-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/012-uaL-biceps-up-ideal.csv",
+      "sha256": "20e022830df54660b3150c3e13585f25ebef64d0a2473abcbcb1bea5e5c7a978",
+      "bytes": 4575
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/133-uaL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/133-uaL-biceps-up-throw.csv",
+      "sha256": "7563f1eaef34dca1c071557c8f74e2bb2104a97cde68ea70d90507340b58093a",
+      "bytes": 2063
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/134-uaL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/134-uaL-biceps-up-throw.csv",
+      "sha256": "3d1df07a5cff72ae5a47019b72ad3d8a2934f71cc739ec28a04e8c47072a3d55",
+      "bytes": 1709
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/135-uaL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/135-uaL-biceps-up-throw.csv",
+      "sha256": "eb068364df5d6ab833b17be7a941b6b83fb9a007abbc1acc43c5ac231c0ff93d",
+      "bytes": 1985
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/136-uaL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/136-uaL-biceps-up-throw.csv",
+      "sha256": "a10f5246f1aae1cbe90738feb4eda9ef4c3ef255d229c5e1b56a3c55e8a18f90",
+      "bytes": 2299
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/137-uaL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/137-uaL-biceps-up-throw.csv",
+      "sha256": "60f23450006042029576869a751a3505a534fa1da4d5006b0938daaaac33958c",
+      "bytes": 2309
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/138-uaL-biceps-up-throw.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/138-uaL-biceps-up-throw.csv",
+      "sha256": "9577b981e2cbe32555a3fa21d2cebcbb488600f0361398153a5f9dec2b01fbb9",
+      "bytes": 1963
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/1393-uaL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/1393-uaL-biceps-up-elbow.csv",
+      "sha256": "0baf67ddea456861ac2618383931e70490044405d5f35582f29a9e486d11faf6",
+      "bytes": 1605
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/1394-uaL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/1394-uaL-biceps-up-elbow.csv",
+      "sha256": "39e9211e8609b45bef1c6eee9bab51bdebf543e46c1aba1820bec7e94df494bf",
+      "bytes": 1993
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/1395-uaL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/1395-uaL-biceps-up-elbow.csv",
+      "sha256": "e001cabd3b1bbd59ec374686af3eb6c30613d9e3ba77783dbfc4f17f81cf1518",
+      "bytes": 1286
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/1396-uaL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/1396-uaL-biceps-up-elbow.csv",
+      "sha256": "597dd468b3f9a14007365ab0ccc967e369ead64cf72799f12d89bc48dde54089",
+      "bytes": 1207
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/1397-uaL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/1397-uaL-biceps-up-elbow.csv",
+      "sha256": "25a49fcbea7447a239f450afae53bed244de6cc1fa9dd886927f9c34492044a3",
+      "bytes": 1608
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/biceps-up/upperleftarm/1398-uaL-biceps-up-elbow.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/biceps-up/upperleftarm/1398-uaL-biceps-up-elbow.csv",
+      "sha256": "f1e8f004babe8c295b54f28a46c85ced2a19a6989a3042655ab018d626db7f8c",
+      "bytes": 1211
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/139990-laL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/139990-laL-ohp-ideal.csv",
+      "sha256": "6788f39f93b42e859084eabce63b1d614b04c18c9e17f35cf973a8b947c33661",
+      "bytes": 2959
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/139991-laL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/139991-laL-ohp-ideal.csv",
+      "sha256": "3717aa3746433d9778df72d2c53e48093310282afe0ddfe5725cc48a17d920d3",
+      "bytes": 2427
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/139992-laL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/139992-laL-ohp-ideal.csv",
+      "sha256": "00fa53a6ce96723b14a00c6ff500df015e98d69a0b9a5d112cddcb0a1cede3ea",
+      "bytes": 2288
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/139993-laL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/139993-laL-ohp-ideal.csv",
+      "sha256": "fc6a02ef362f762e234e6a6001475d5d4c489851f93a71891c58abc6320f6e91",
+      "bytes": 2400
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/139994-laL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/139994-laL-ohp-ideal.csv",
+      "sha256": "95dd2b5343deef40e10258f27ae748e21a6e9763a450e328b37f9cd1cb4892b3",
+      "bytes": 2511
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/139995-laL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/139995-laL-ohp-ideal.csv",
+      "sha256": "c00040a5ac17411186b3f9ccd53515b4b299b2984b9704011ff93dbc49442472",
+      "bytes": 3226
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/139996-laL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/139996-laL-ohp-ideal.csv",
+      "sha256": "b0c51d95538d35fe5f30844b562383be16340c44f1b5f884285a1c966023812b",
+      "bytes": 2055
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/1399993-laL-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/1399993-laL-ohp-low-elbows.csv",
+      "sha256": "04d43f14353c6b2b9982e5f0e751960350bd0da2f218ea44cea9086c98817057",
+      "bytes": 1536
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/1399994-laL-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/1399994-laL-ohp-low-elbows.csv",
+      "sha256": "2aad112e2bc9febc9faf8a096f5314f34cb77fd4deada2edc44cc306344472cf",
+      "bytes": 2252
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/1399995-laL-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/1399995-laL-ohp-low-elbows.csv",
+      "sha256": "f9f6acc19496c7a479632c47fb7952edb47a30bdcf6e2c9a77c1ab98cca688f1",
+      "bytes": 2144
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/1399996-laL-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/1399996-laL-ohp-low-elbows.csv",
+      "sha256": "492ee1c1843711be17b1b84bc1fd02e5de53878409669316363f1d828a705a53",
+      "bytes": 2731
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/lowerleftarm/1399997-laL-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/lowerleftarm/1399997-laL-ohp-low-elbows.csv",
+      "sha256": "50f4c1874736805d697ed22b3b3aa5cafd77a2025af8cf126c1f8d01a00d69ff",
+      "bytes": 3173
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/139990-sp2-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/139990-sp2-ohp-ideal.csv",
+      "sha256": "422d289424e106e588ac097c8a7b03b6e51707fbc8930e916a2940c89f54bee8",
+      "bytes": 2918
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/139991-sp2-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/139991-sp2-ohp-ideal.csv",
+      "sha256": "7115237b7eafad634fddff8a1ef53a9be391cfe26fde4953c9f56d2549c58e00",
+      "bytes": 2404
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/139992-sp2-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/139992-sp2-ohp-ideal.csv",
+      "sha256": "bb0d1fe2df92af5ba75242c8201f7852fcefc2351df77d047527c348cf8ce60a",
+      "bytes": 2280
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/139993-sp2-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/139993-sp2-ohp-ideal.csv",
+      "sha256": "8bee29bb4d6fffd574b1cde89fe9f34054ab26bd07aa619cceb2cd9d2f239735",
+      "bytes": 2356
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/139994-sp2-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/139994-sp2-ohp-ideal.csv",
+      "sha256": "8e88c19cb3870b35c84014edad585c4d5facb546dea4830765bd54f563d214d4",
+      "bytes": 2551
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/139995-sp2-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/139995-sp2-ohp-ideal.csv",
+      "sha256": "3c73de68e8f126b8b32e5a0a67a56ea8b331f8baaf538fc7e8c88779a8495374",
+      "bytes": 3237
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/139996-sp2-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/139996-sp2-ohp-ideal.csv",
+      "sha256": "b3b44f733784bb05a2e142d6ad801d44513b8bb509488ea952375bb06ddedc59",
+      "bytes": 2016
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/1399993-sp2-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/1399993-sp2-ohp-low-elbows.csv",
+      "sha256": "3492ce607f0777964b352d8ac31632c12ffd2ad33608ae0320b372d0062993b0",
+      "bytes": 1474
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/1399994-sp2-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/1399994-sp2-ohp-low-elbows.csv",
+      "sha256": "8b22cfeb1cda6eac881e05f58abd403bb9acad7a9d08939be6545e2df5107cf4",
+      "bytes": 2260
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/1399995-sp2-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/1399995-sp2-ohp-low-elbows.csv",
+      "sha256": "2b7ebdfe0f3f6aa6a4cf39d63f8ceecec20bbf1f45f5adf78c288ce7dc4e83b0",
+      "bytes": 2184
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/1399996-sp2-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/1399996-sp2-ohp-low-elbows.csv",
+      "sha256": "716680972cc5cc561c63f35cf3d390c625f68d0cbbfc0ff8ebe3f985bf656dda",
+      "bytes": 2836
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/spine/1399997-sp2-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/spine/1399997-sp2-ohp-low-elbows.csv",
+      "sha256": "1119e4f538e9bb7be24d23ad8b57d45fbfea4a848372fb485a9d73c739758562",
+      "bytes": 3256
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/139990-uaL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/139990-uaL-ohp-ideal.csv",
+      "sha256": "6c25e7277fa6d28353a0c9ee32209435776b9faefdc955ccd26a0651c6909d4c",
+      "bytes": 2996
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/139991-uaL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/139991-uaL-ohp-ideal.csv",
+      "sha256": "6980562eaeb7c297a5f62ed553c44e7c315011835bacd5e3f35779e387d7e3d9",
+      "bytes": 2391
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/139992-uaL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/139992-uaL-ohp-ideal.csv",
+      "sha256": "b311739fdb75b2e2433a97f9de30a178a2ba8e0aa5571868e53542f41afd6bd4",
+      "bytes": 2213
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/139993-uaL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/139993-uaL-ohp-ideal.csv",
+      "sha256": "c37e79de0fdb1cb50a0437e5e6309ead8ed9cd29311768066615218c5bae072e",
+      "bytes": 2402
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/139994-uaL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/139994-uaL-ohp-ideal.csv",
+      "sha256": "b529eabd20192c4c1e29a5eb2d225ce80afacfc31d8e4161e28f283d1d4e84bc",
+      "bytes": 2515
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/139995-uaL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/139995-uaL-ohp-ideal.csv",
+      "sha256": "49d432186d466c85ce439ece2b928c5f14a207b2ca615586a192884b4cc5a6ec",
+      "bytes": 3221
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/139996-uaL-ohp-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/139996-uaL-ohp-ideal.csv",
+      "sha256": "e67681eac42c6517b895196d151837e6e71a454785306d44d710c91b52edeca4",
+      "bytes": 2071
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/1399993-uaL-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/1399993-uaL-ohp-low-elbows.csv",
+      "sha256": "4665d616ecf74997054fa628310aa4c50b15f5298800e130bde6294a9a9d149e",
+      "bytes": 1527
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/1399994-uaL-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/1399994-uaL-ohp-low-elbows.csv",
+      "sha256": "b9573d4c708bf8832ad7fc9a183cf898a5473df0500ce10e493dd27f7e623398",
+      "bytes": 2247
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/1399995-uaL-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/1399995-uaL-ohp-low-elbows.csv",
+      "sha256": "599c92633f09281197237789c39782dacaf64ff32552676f02081b6c7dbd8453",
+      "bytes": 2147
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/1399996-uaL-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/1399996-uaL-ohp-low-elbows.csv",
+      "sha256": "d7869184498e6f3a3f540445afdeaefb7006a4929d0973b7b5a0582de5a23549",
+      "bytes": 2730
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/ohp/upperleftarm/1399997-uaL-ohp-low-elbows.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/ohp/upperleftarm/1399997-uaL-ohp-low-elbows.csv",
+      "sha256": "e4c98b50b01cd70f9ff76fb7405fab2ba65637d17824c7d85d91968a155efb81",
+      "bytes": 3173
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139973-laL-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139973-laL-squat-ideal.csv",
+      "sha256": "6b54d5b7f09291ae20ea4bd56396c1c9c8bc082603c4413f94acf68de45d2f0d",
+      "bytes": 2691
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139974-laL-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139974-laL-squat-ideal.csv",
+      "sha256": "83388dab79ab05838ecab8e6f798dc2d7f8454c7b38ddce21e565615d3f1598e",
+      "bytes": 3258
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139975-laL-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139975-laL-squat-ideal.csv",
+      "sha256": "b4e62ce4d2e209f1f4d2c38e23ef49ac3a9165d455ee83af836676333b498879",
+      "bytes": 3093
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139976-laL-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139976-laL-squat-ideal.csv",
+      "sha256": "de7f849bc10e7fbf670fbb625d59df2d86a0f1e4ed7db416194239f6f70cff80",
+      "bytes": 3550
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139977-laL-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139977-laL-squat-ideal.csv",
+      "sha256": "a89ec273fa99bbcc5613cb48c7565396bbbd37589cdb52241dae0d22a10644c3",
+      "bytes": 2719
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139978-laL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139978-laL-squat-heels-up.csv",
+      "sha256": "77817a5f3d05b04d6074ed5cce0fadbe159de46c84332a9e83d88052edb191e0",
+      "bytes": 2310
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139979-laL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139979-laL-squat-heels-up.csv",
+      "sha256": "9483ba1196792a8b731c38d7ab9165b4b969cfe2add1db78887e055379255c47",
+      "bytes": 2543
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139980-laL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139980-laL-squat-heels-up.csv",
+      "sha256": "172e8513ed3f08c1db5e970dedad745a2bac2c2dd77c725dcddb17355b8ea01d",
+      "bytes": 2006
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139981-laL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139981-laL-squat-heels-up.csv",
+      "sha256": "267ab08a003c46d144d2ff9132900a86c46f9f310104a2ceeb615df033f539f1",
+      "bytes": 1852
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139982-laL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139982-laL-squat-heels-up.csv",
+      "sha256": "d26eb506def9b78b2ee6b9cc2de8a835518d97dbb21f619ed856278d44f71c83",
+      "bytes": 2393
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139983-laL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139983-laL-squat-heels-up.csv",
+      "sha256": "7fd96aeb4e38889dbfe03165670f9674929987292a483dec661c47a228410be2",
+      "bytes": 1791
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139984-laL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139984-laL-squat-knees-in.csv",
+      "sha256": "0e5185684206268a782a82451ee440861fd3532bd37d1697d922aef7c6152120",
+      "bytes": 3040
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139985-laL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139985-laL-squat-knees-in.csv",
+      "sha256": "8f0281c1731d263ea2a6de2528c3f0f493360657073f681c2919589c3062d78f",
+      "bytes": 2186
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139986-laL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139986-laL-squat-knees-in.csv",
+      "sha256": "9cef2a2cf3944c1125ed057e079876eacf978c5ab940e84ca871d2845939e9c0",
+      "bytes": 2392
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139987-laL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139987-laL-squat-knees-in.csv",
+      "sha256": "7e20472e354367af5e9935326557249c0434e55965e116de00b0ebe03935a353",
+      "bytes": 2384
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139988-laL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139988-laL-squat-knees-in.csv",
+      "sha256": "bbe59c64cf84be163a7430dd2d42dae698c3bfda2d14cae449989aca4f8dd4c1",
+      "bytes": 2563
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/lowerleftarm/139989-laL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/lowerleftarm/139989-laL-squat-knees-in.csv",
+      "sha256": "6bb9631aa7dfb11c08afe063884afe4beda54d2ef5f0038239f7f166b1025f09",
+      "bytes": 2563
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139973-sp2-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139973-sp2-squat-ideal.csv",
+      "sha256": "8489bf621ccaa4739ae2d434ae98435bca2245e79fc8b4f90ef7168d2a5bc236",
+      "bytes": 2761
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139974-sp2-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139974-sp2-squat-ideal.csv",
+      "sha256": "511cf4c3cd5ca5ba32f1e19cf2b3f4c66382d9c74c9a03505e850079974ace50",
+      "bytes": 3452
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139975-sp2-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139975-sp2-squat-ideal.csv",
+      "sha256": "a858e7fedd1db497863b36d7aea95ca2213ad7ee6d816f5e4856eb459f4d86d2",
+      "bytes": 3221
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139976-sp2-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139976-sp2-squat-ideal.csv",
+      "sha256": "1798423b91e7fadf4959029af70c0deb8fad5d2147557f39b7186d5511d32a49",
+      "bytes": 3724
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139977-sp2-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139977-sp2-squat-ideal.csv",
+      "sha256": "a8bfdfff3eb19e15fdfd3917c7b29caf33fc2d66f86976a2750dd3c44cb772f7",
+      "bytes": 2887
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139978-sp2-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139978-sp2-squat-heels-up.csv",
+      "sha256": "112c6701faf5568e0bbaa4d04eae19e30fc136848f0d867ba476c39cecf0c982",
+      "bytes": 2406
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139979-sp2-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139979-sp2-squat-heels-up.csv",
+      "sha256": "8ed292d1b35960e0f702e1cda81cb215b0cba46b8abadcc9c4cd961b4bf0d8da",
+      "bytes": 2651
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139980-sp2-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139980-sp2-squat-heels-up.csv",
+      "sha256": "45eb3e3aaa20e34413f3287ac0c3a08b75b3ee508a2e6f5468080d755f3359d9",
+      "bytes": 2037
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139981-sp2-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139981-sp2-squat-heels-up.csv",
+      "sha256": "56183b0d7e76fd9c4689664f64052df39030555127faa3530028f588a13369dc",
+      "bytes": 1894
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139982-sp2-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139982-sp2-squat-heels-up.csv",
+      "sha256": "861f09efeef2447ba18797a00ff340ee11d310fad8b693e24f5f16c0128221da",
+      "bytes": 2448
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139983-sp2-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139983-sp2-squat-heels-up.csv",
+      "sha256": "fcb2cdda14a1259313e60480a66cc645cd91f1e5782a846a0ad05ece9f341d3d",
+      "bytes": 1867
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139984-sp2-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139984-sp2-squat-knees-in.csv",
+      "sha256": "db26e51f95966a29d6385cac09601b9769b9a25a957c366f30928afaf7d0f0e0",
+      "bytes": 3141
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139985-sp2-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139985-sp2-squat-knees-in.csv",
+      "sha256": "506b0d91b56bf9462c8e8b90ee7f7712e3dc4e095bd1a3519bbf6985561ef5fa",
+      "bytes": 2250
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139986-sp2-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139986-sp2-squat-knees-in.csv",
+      "sha256": "0451841ef0c8699cbfb33073ed37bebe8c5ccc4072a9ed0861be609476e0fc29",
+      "bytes": 2451
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139987-sp2-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139987-sp2-squat-knees-in.csv",
+      "sha256": "a7f9ae46787ddad5b9973438d1b4bdf5226a05f85a17f1f7e1a3affc9853896e",
+      "bytes": 2415
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139988-sp2-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139988-sp2-squat-knees-in.csv",
+      "sha256": "2363731775348a58f2c148fdb0a992180d75234afd74c3f08016921d01dc524f",
+      "bytes": 2688
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/spine/139989-sp2-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/spine/139989-sp2-squat-knees-in.csv",
+      "sha256": "05b28fbeb228d4bb6847ab6e766078ddf375a13039fce7333016446aa212a202",
+      "bytes": 2674
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139973-uaL-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139973-uaL-squat-ideal.csv",
+      "sha256": "01b8c91a4b1c19778e5b2d9e8d70ccd1d600c7eca43e5f05550b5e4622611574",
+      "bytes": 2672
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139974-uaL-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139974-uaL-squat-ideal.csv",
+      "sha256": "5275bed322543dbb2d828dbca87edfe020c8f7e2e1919efe8abb7ef660dbc9ed",
+      "bytes": 3278
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139975-uaL-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139975-uaL-squat-ideal.csv",
+      "sha256": "6b2422820a04b7bf3b2615ac309b3008134360a954a38f87d5a8d7e6cd2ea973",
+      "bytes": 3054
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139976-uaL-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139976-uaL-squat-ideal.csv",
+      "sha256": "dfeb96f493b89538af5baa660adb6fe5d537ac3f905e9a5feea935dc142f2b59",
+      "bytes": 3507
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139977-uaL-squat-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139977-uaL-squat-ideal.csv",
+      "sha256": "17f6b10096ee76dbcad8e3f1f0a35c9ce9a46da9975fd554a3172fabef43726f",
+      "bytes": 2751
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139978-uaL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139978-uaL-squat-heels-up.csv",
+      "sha256": "903e59a43383e1804a4360a6e982eecae25e643e854a3880bfa7cd928ca347c7",
+      "bytes": 2314
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139979-uaL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139979-uaL-squat-heels-up.csv",
+      "sha256": "5b0fefd8eb858fb84471aa789b6b9e2bc7c1cd4470a590363fc1b5d8acdcf5f3",
+      "bytes": 2553
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139980-uaL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139980-uaL-squat-heels-up.csv",
+      "sha256": "ac0c763e23a8607a4f0e1fd9f5283a4703d8f00ac96b708c6c33e5d121f4fced",
+      "bytes": 2002
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139981-uaL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139981-uaL-squat-heels-up.csv",
+      "sha256": "a6c296d04f4ebf554869bc1f427b92783bed9ddfb4e6ac0dcf9b2c83fa18916f",
+      "bytes": 1860
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139982-uaL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139982-uaL-squat-heels-up.csv",
+      "sha256": "be83eacec11fefbdba9364c0f6c7329c3afb46a922dc22c1828dc0f1fba7893c",
+      "bytes": 2384
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139983-uaL-squat-heels-up.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139983-uaL-squat-heels-up.csv",
+      "sha256": "ab00a97b58ff3d4af5dee06a3819843a4f95befb4212c94be952972bfdd66065",
+      "bytes": 1780
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139984-uaL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139984-uaL-squat-knees-in.csv",
+      "sha256": "4c00b3885008167bd255d028e25d5e803b4636d25347fb0a303174711eddf183",
+      "bytes": 3008
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139985-uaL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139985-uaL-squat-knees-in.csv",
+      "sha256": "e93023f63e6f7916533c84abfcd86abd6b93f2db6a7e54f581e0f95dbbaba402",
+      "bytes": 2174
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139986-uaL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139986-uaL-squat-knees-in.csv",
+      "sha256": "733e5e65f8c2b2a0faf39429a321364bcfffeec8cc299fc7a96863163f70f467",
+      "bytes": 2360
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139987-uaL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139987-uaL-squat-knees-in.csv",
+      "sha256": "561bc612037ffb03c677582e98afb1dac0abcbe3887c89cf3e4d598b3d22f4da",
+      "bytes": 2359
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139988-uaL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139988-uaL-squat-knees-in.csv",
+      "sha256": "135152e66f82d253504b29b93751f91c278c78a3e67c5b6c48c9a6416a3dcce7",
+      "bytes": 2561
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/squat/upperleftarm/139989-uaL-squat-knees-in.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/squat/upperleftarm/139989-uaL-squat-knees-in.csv",
+      "sha256": "c09a991f08039eef04446b5bf6969bc98cf183fc8013588b3bc90b13051f8d03",
+      "bytes": 2574
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/lowerleftarm/13987-laL-step-twist-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/lowerleftarm/13987-laL-step-twist-ideal.csv",
+      "sha256": "4ed47eaece1de23a6f2ccf3b601ae0951016b42fc8c9de767548be3b5dc2c323",
+      "bytes": 3721
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/lowerleftarm/13988-laL-step-twist-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/lowerleftarm/13988-laL-step-twist-ideal.csv",
+      "sha256": "4d44348b2ddc68535bd7091e64d1471d12ef6e3b5bebf8171659232252f63171",
+      "bytes": 4391
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/lowerleftarm/13989-laL-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/lowerleftarm/13989-laL-step-twist-short.csv",
+      "sha256": "a1f65d2b8f45aacee409d6131f620dfc1037231a1cf6807285b71143d1f746e4",
+      "bytes": 3823
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/lowerleftarm/13990-laL-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/lowerleftarm/13990-laL-step-twist-short.csv",
+      "sha256": "ed508be09c83aada2d55a2340be6b6e7975d60281efc740df05c1ebe708e5c71",
+      "bytes": 3675
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/lowerleftarm/13991-laL-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/lowerleftarm/13991-laL-step-twist-short.csv",
+      "sha256": "f8ae40ed6b1137385f1e8d97326fb5f8dff4dc0a288d0b116560067fbb9f5bcb",
+      "bytes": 3687
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/lowerleftarm/13992-laL-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/lowerleftarm/13992-laL-step-twist-short.csv",
+      "sha256": "5769c106a83afd7a42f1ffb7f41ae74b2224c50268ddac79fc6e2ad99b194968",
+      "bytes": 3771
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/lowerleftarm/13993-laL-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/lowerleftarm/13993-laL-step-twist-short.csv",
+      "sha256": "d88ec73f0db2b3c0d7f1132155b053850924b1b85678db843f2ed38ad0bcd278",
+      "bytes": 3765
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/lowerleftarm/13994-laL-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/lowerleftarm/13994-laL-step-twist-long.csv",
+      "sha256": "3ab81895db443383ca11a80f4685fd30f82017e2ff5efef4f94f082a48f05baa",
+      "bytes": 3790
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/lowerleftarm/13995-laL-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/lowerleftarm/13995-laL-step-twist-long.csv",
+      "sha256": "e112e28aa79994e18dc3e1285321561cec37c0f188b89d213de2993adc4f5dca",
+      "bytes": 2963
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/lowerleftarm/13996-laL-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/lowerleftarm/13996-laL-step-twist-long.csv",
+      "sha256": "314f728e9b4779b0cc70a928e506b01721258a1a023535a96607d74916f8c9c6",
+      "bytes": 5113
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/lowerleftarm/13997-laL-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/lowerleftarm/13997-laL-step-twist-long.csv",
+      "sha256": "e3fe265c28200e2a70cb0f0d2fa10e7cce28ea85ae358470b35dcdd424dcfb34",
+      "bytes": 3096
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/spine/13987-sp2-step-twist-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/spine/13987-sp2-step-twist-ideal.csv",
+      "sha256": "5db5cc741dad2641c649b6a46fff2834fdf30f8092be9d2c315f82eddca1d0a0",
+      "bytes": 3839
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/spine/13988-sp2-step-twist-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/spine/13988-sp2-step-twist-ideal.csv",
+      "sha256": "caf74d777ea80fb33284b0640aadf73630aa9d8c59935f16a390b1abfc3971b7",
+      "bytes": 4556
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/spine/13989-sp2-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/spine/13989-sp2-step-twist-short.csv",
+      "sha256": "a6cd1f97fd4dd40a573b686bbed51a57053ca1bab2f11381dff6ed5b7f069828",
+      "bytes": 3912
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/spine/13990-sp2-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/spine/13990-sp2-step-twist-short.csv",
+      "sha256": "d1f4f1ecffe9cf78c7217c57e4e1cacee9c27ae41a7a4e9f3512f522b6a4c0e7",
+      "bytes": 3768
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/spine/13991-sp2-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/spine/13991-sp2-step-twist-short.csv",
+      "sha256": "157537aaaa3dc3e40402dc74787b7240b9ae9783f0a908dace90d47ca9a4dbfa",
+      "bytes": 3784
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/spine/13992-sp2-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/spine/13992-sp2-step-twist-short.csv",
+      "sha256": "20c31ab6572f0d0819eec0391168b1cbace5cba5d9ca5d6eef9dfe08fab9e36d",
+      "bytes": 3800
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/spine/13993-sp2-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/spine/13993-sp2-step-twist-short.csv",
+      "sha256": "e08a775ed10782296608c2e27b53565656717e6fd8bc7c704e6df32366f66a00",
+      "bytes": 3822
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/spine/13994-sp2-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/spine/13994-sp2-step-twist-long.csv",
+      "sha256": "fe31baf4758bcfdaf3d9269097c51bb10b811f0b6b05439a557516f99d0b1e3f",
+      "bytes": 3840
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/spine/13995-sp2-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/spine/13995-sp2-step-twist-long.csv",
+      "sha256": "fb51c9b2540b115c69c3187052de980183732ff35b92ed680c8f9d51c9ec6ba3",
+      "bytes": 2995
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/spine/13996-sp2-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/spine/13996-sp2-step-twist-long.csv",
+      "sha256": "0fa81165eff524d6758e3a711b95958bfd4ea858fa5c2287b126f8adaf0b5487",
+      "bytes": 5161
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/spine/13997-sp2-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/spine/13997-sp2-step-twist-long.csv",
+      "sha256": "902046d32e3b9e1e708db6c14caaaca7c2d8100cd055c244c27b54cc25584ed4",
+      "bytes": 3063
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/upperleftarm/13987-uaL-step-twist-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/upperleftarm/13987-uaL-step-twist-ideal.csv",
+      "sha256": "46a2d825840ff2c86811ea8ef0ba40b0af7cb3fc28ac16e5e723eca0f1611828",
+      "bytes": 3687
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/upperleftarm/13988-uaL-step-twist-ideal.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/upperleftarm/13988-uaL-step-twist-ideal.csv",
+      "sha256": "762e67892cbd6971241065478351d7637bc9ec162dc98d7a6ae7604c93f41dc0",
+      "bytes": 4345
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/upperleftarm/13989-uaL-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/upperleftarm/13989-uaL-step-twist-short.csv",
+      "sha256": "c4ded14fdb431b53d184944046303d856bbe4f2f1e58792d5a578eac8866ba35",
+      "bytes": 3802
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/upperleftarm/13990-uaL-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/upperleftarm/13990-uaL-step-twist-short.csv",
+      "sha256": "e8054622a78debb149f3fe8a54e20478e639c0ab67039d6438ea99096be37b27",
+      "bytes": 3703
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/upperleftarm/13991-uaL-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/upperleftarm/13991-uaL-step-twist-short.csv",
+      "sha256": "6a9f2e20eb4f322b53fbdf1c44598f44ed9e591d56c7b1af1681235247bdeaa7",
+      "bytes": 3746
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/upperleftarm/13992-uaL.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/upperleftarm/13992-uaL.csv",
+      "sha256": "dd9cb25bb7bce17f9b52138ca786887d52860eddbf9b901e20f7cdea031f8287",
+      "bytes": 3814
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/upperleftarm/13993-uaL-step-twist-short.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/upperleftarm/13993-uaL-step-twist-short.csv",
+      "sha256": "4f183283fd16ff6df77f757b2d49be9fba54fc6950bbf065db7e927a620b7c98",
+      "bytes": 3767
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/upperleftarm/13994-uaL-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/upperleftarm/13994-uaL-step-twist-long.csv",
+      "sha256": "ba2c585f216b78f6d8d849efb71aeb6ed71f7d7d2eb1751b5be0b9339e5b95a7",
+      "bytes": 3836
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/upperleftarm/13995-uaL-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/upperleftarm/13995-uaL-step-twist-long.csv",
+      "sha256": "0444a26ebed174dcc69777978988b0a575dc2842f4cdd8d880310ef4bb8ed44e",
+      "bytes": 3007
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/upperleftarm/13996-uaL-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/upperleftarm/13996-uaL-step-twist-long.csv",
+      "sha256": "1a06f795655156d25ec183ac3d58c1565e6b234f88408d0ac78838005d105628",
+      "bytes": 5117
+    },
+    {
+      "source": "study/Figures/Sources/Coordinates/step-twist/upperleftarm/13997-uaL-step-twist-long.csv",
+      "packaged": "trajectory-comparison/src/plots_gen/data/recordings/step-twist/upperleftarm/13997-uaL-step-twist-long.csv",
+      "sha256": "7a7291454128459177902186c6a0fa624635794e0e4149549ba9c19f8273af54",
+      "bytes": 3053
+    },
+    {
+      "source": "phytmo/PROTOCOL.md",
+      "packaged": "PHYTMO/PROTOCOL.md",
+      "sha256": "2b62f1e38f1599002aec75e3581439f9f880d528b93282a127bc61d50d13186b",
+      "bytes": 2715
+    },
+    {
+      "source": "phytmo/REVIEW_AMENDMENT_PROTOCOL.md",
+      "packaged": "PHYTMO/REVIEW_AMENDMENT_PROTOCOL.md",
+      "sha256": "504428727ad370eff88308d14f8e7ef3dc225ff53b8366df963b051140e53957",
+      "bytes": 3930,
+      "imported_sha256": "06d703274f994317412c037b2c7d527f2ff512c6ee7de1632e48dfb0256c8982"
+    },
+    {
+      "source": "phytmo/download_manifest.csv",
+      "packaged": "PHYTMO/download_manifest.csv",
+      "sha256": "ab7ce1bdd633ed0b3d046e2dc9b19ca9b255f9a81953a8931f6bd22b2f571779",
+      "bytes": 50540
+    },
+    {
+      "source": "phytmo/zenodo_record.json",
+      "packaged": "PHYTMO/zenodo_record.json",
+      "sha256": "c536582a77674edb714f129c64a193e8937453d5042c67aa5d6148189e50e522",
+      "bytes": 7243
+    },
+    {
+      "source": "phytmo/zip_inventory.json",
+      "packaged": "PHYTMO/zip_inventory.json",
+      "sha256": "55328e12512a03bae6bd6dd51d697a29ebef6d7f3b7e30b86a25e84cd09f4380",
+      "bytes": 1141453
+    }
+  ],
+  "note": "Recorded data and images are byte-preserved. Path/protocol metadata omit manuscript revision labels. No external study directory is required at runtime.",
+  "dataset": "Retained MedBand and PHYTMO analysis inputs",
+  "source_roots": {
+    "study": "Archived study bundle",
+    "phytmo": "PHYTMO source cache"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "doi": "10.5281/zenodo.6319979",
+  "record_url": "https://zenodo.org/records/6319979",
+  "url": "https://zenodo.org/api/records/6319979/files/PHYTMO.zip/content",
+  "archive_size": 3694420037,
+  "source_checksum": "md5:3c21da9abac392c9f998df379d4b7f42",
+  "license": "CC-BY-4.0",
+  "selected_files": 356,
+  "selection": "Original optical-interpolated rigid-body CSVs for EFE, EAH and SQT"
+}

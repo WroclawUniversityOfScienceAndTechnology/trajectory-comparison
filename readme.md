@@ -16,13 +16,78 @@ It provides three comparisons:
 Errors are median-filtered before reporting. Coordinates are expected in meters.
 The time comparison currently evaluates the Z coordinate only.
 
+## Usage
+
+Run these commands from `pack/trajectory-comparison` after `poetry install`.
+The project's `pyproject.toml`, `poetry.lock` and `poetry.toml` contain the package,
+dependency, command and local-environment configuration for both workflows.
+
+### Original recording comparisons (`rgb_compare`)
+
+Compare one recording against a reference:
+
+```bash
+poetry run trajectory-comparison -i tests/it/test_plots/movementRecording-1594855278.csv -m tests/it/test_plots/movementRecording-1594855305.csv -o out/comparison.csv
+```
+
+Compare a directory of recordings, or open the original interactive plots:
+
+```bash
+poetry run trajectory-comparison -i tests/it/test_plots/movementRecording-1594855278.csv -d tests/it/test_plots/ -o out/all-recordings.csv
+poetry run trajectory-comparison -a -i tests/it/test_plots/movementRecording-1594855278.csv -m tests/it/test_plots/movementRecording-1594855305.csv
+```
+
+The original `src/rgb_compare` library, `compare_mod.RgbCmp`, comparison methods,
+filtering, report format and comparison options are preserved. `compare_mod.py`
+and every file in `rgb_compare` match the original project sources. A separate
+`trajectory_cli.py` routes only the new `figures` and `phytmo` commands; ordinary
+comparison arguments are passed to the original CLI.
+Poetry uses `run.py` as its entry point. In a source checkout, this launcher adds
+the local `src` directory to the import path before loading the dispatcher.
+
+### Article figures and PHYTMO
+
+The additional commands reproduce the figures from the packaged study evidence.
+They use the retained analysis definitions,
+which differ from the three legacy comparisons described above.
+
+From **this directory** (`pack/trajectory-comparison`):
+
+```bash
+poetry install
+poetry run trajectory-comparison figures --figures 5 6 7 --formats svg
+poetry run trajectory-comparison figures --all --formats svg pdf png
+```
+
+Results go to `../figures/generated`, preserving the existing article figures.
+The source runner works with the same options:
+`poetry run python run.py figures --figures 5 6 7 --formats svg`.
+If Poetry selects an older activated environment, use
+`./.venv/bin/python run.py figures --figures 5 6 7 --formats svg` directly.
+See [the environment troubleshooting steps](docs/ARTICLE_FIGURES.md#if-figures-reports-that--i--ideal_pattern-is-required).
+
+The 356 original optical PHYTMO CSVs used in the article are included in
+`../PHYTMO/optical_selected.zip`. Recompute the comparisons and Figure 8:
+
+```bash
+poetry run trajectory-comparison phytmo verify
+poetry run trajectory-comparison phytmo analyse
+poetry run trajectory-comparison figures --figures 8 --formats svg pdf png --phytmo-results ../results/phytmo
+```
+
+The analysis hashes every original input, keeps development participants separate,
+recomputes participant pairs and 50,000-resample intervals, and checks all generated
+participant results against the retained study tables. No download or access to
+`publication/` is required. See the complete [article figure guide](docs/ARTICLE_FIGURES.md)
+for figure-to-input mappings, SVG limitations, densities, output files and attribution.
+
 ## Requirements and installation
 
 Install **Python 3.12** and **Poetry 1.8 or newer**. Python 3.12 matches the
 `package_generator` development workflow. See the
 [Poetry installation guide](https://python-poetry.org/docs/#installation).
 
-From the repository root:
+From the `trajectory-comparison` project root:
 
 ```bash
 poetry env use python3.12
@@ -202,7 +267,9 @@ test results, and archives the wheel and source distribution. Local setup and CI
 use the same `pyproject.toml` and `poetry.lock`.
 
 Runtime dependencies are SciPy for fitting/filtering and Matplotlib for plots;
-NumPy is installed as their dependency. Pytest belongs to the development group.
+NumPy for array calculations is also declared directly. The same locked versions
+are used by the original comparisons and the article plotting code. Pytest belongs
+to the development group.
 To install only the application dependencies, use `poetry install --only main`.
 
 To update dependencies deliberately, edit `pyproject.toml` or use `poetry add`,

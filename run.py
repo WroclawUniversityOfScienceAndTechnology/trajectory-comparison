@@ -4,9 +4,11 @@
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+source_directory = Path(__file__).resolve().parent / "src"
+if source_directory.is_dir():
+    sys.path.insert(0, str(source_directory))
 
-from compare_mod import main
+from trajectory_cli import main
 
 
 if __name__ == "__main__":
