@@ -66,12 +66,14 @@ If Poetry selects an older activated environment, use
 `./.venv/bin/python run.py figures --figures 5 6 7 --formats svg` directly.
 See [the environment troubleshooting steps](docs/ARTICLE_FIGURES.md#if-figures-reports-that--i--ideal_pattern-is-required).
 
-The 356 original optical PHYTMO CSVs used in the article are included in
-`../PHYTMO/optical_selected.zip`. Recompute the comparisons and Figure 8:
+PHYTMO is an optional external dataset and its large archive does not need to
+be attached to this repository. Prepare the selected original inputs by
+following the [PHYTMO download and setup guide](tools/README.md), then
+recompute the comparisons and Figure 8:
 
 ```bash
-poetry run trajectory-comparison phytmo verify
-poetry run trajectory-comparison phytmo analyse
+poetry run trajectory-comparison phytmo verify --dataset-dir ../PHYTMO
+poetry run trajectory-comparison phytmo analyse --dataset-dir ../PHYTMO --output ../results/phytmo
 poetry run trajectory-comparison figures --figures 8 --formats svg pdf png --phytmo-results ../results/phytmo
 ```
 

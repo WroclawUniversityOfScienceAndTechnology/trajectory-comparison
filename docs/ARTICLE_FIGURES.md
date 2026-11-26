@@ -1,9 +1,10 @@
 # Reproduce the MedBand article figures
 
 These commands generate the numbered figures from the retained study results.
-The code, plotting tables,
-165 MedBand coordinate arrays and selected original PHYTMO optical files are
-contained within `pack`. You can move this folder without the `publication`
+The code, plotting tables and 165 MedBand coordinate arrays are included in
+`pack`. PHYTMO optical files are prepared locally with the
+[`tools/README.md`](../tools/README.md) instructions; the large archive need not
+be attached to the repository. You can move `pack` without the `publication`
 directory. The manuscript and existing `pack/figures` files are not modified.
 
 ## 1. Install and generate Figures 5–7
@@ -144,9 +145,10 @@ replacing figures in the article.
 
 ## 3. Recompute PHYTMO and use it for Figure 8
 
-The selected original files are in `pack/PHYTMO/optical_selected.zip`, accompanied
-by the original member checksums, deposit metadata, attribution and the saved
-analysis protocols. The local archive contains 356 original optical-interpolated
+After following the [PHYTMO preparation guide](../tools/README.md), the selected
+original files are in `pack/PHYTMO/optical_selected.zip`, accompanied by the
+original member checksums, deposit metadata, attribution and the saved analysis
+protocols. The local archive contains 356 original optical-interpolated
 rigid-body CSVs for EFE, EAH and SQT, totalling 1,734,732,494 uncompressed bytes.
 It is about 624 MiB compressed. It is a subset of the public deposit, not the
 complete PHYTMO archive. The analysis reads the ZIP directly; extraction is unnecessary.
@@ -154,13 +156,13 @@ complete PHYTMO archive. The analysis reads the ZIP directly; extraction is unne
 Verify both the local archive and all original members:
 
 ```bash
-poetry run trajectory-comparison phytmo verify
+poetry run trajectory-comparison phytmo verify --dataset-dir ../PHYTMO
 ```
 
 Recompute the primary 201-point analysis:
 
 ```bash
-poetry run trajectory-comparison phytmo analyse
+poetry run trajectory-comparison phytmo analyse --dataset-dir ../PHYTMO
 poetry run trajectory-comparison figures --figures 8 --formats svg pdf png --phytmo-results ../results/phytmo
 ```
 
@@ -195,7 +197,7 @@ For the exploratory density controls, resample the original CSVs directly at eac
 requested density:
 
 ```bash
-poetry run trajectory-comparison phytmo analyse --points 101 201 401 --output ../results/phytmo_all_densities
+poetry run trajectory-comparison phytmo analyse --dataset-dir ../PHYTMO --points 101 201 401 --output ../results/phytmo_all_densities
 ```
 
 The plot in the manuscript still uses the 201-point, original-frame polyline

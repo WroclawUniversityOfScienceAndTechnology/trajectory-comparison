@@ -7,8 +7,10 @@ import sys
 
 def pack_root():
     for candidate in [*Path(__file__).resolve().parents, Path.cwd(), Path.cwd().parent]:
-        if (candidate/'trajectory-comparison/pyproject.toml').is_file() and (candidate/'PHYTMO').is_dir():
+        if (candidate/'trajectory-comparison/pyproject.toml').is_file():
             return candidate
+        if candidate.name == 'trajectory-comparison' and (candidate/'pyproject.toml').is_file():
+            return candidate.parent
     return None
 
 
@@ -30,7 +32,7 @@ def main(argv=None):
     figures.add_argument('--dpi',type=int,default=400,help='PNG resolution (default: 400; does not affect vector plots).')
     figures.add_argument('--phytmo-results',type=Path,
                          help='Use participant CSVs recomputed by phytmo analyse for Figure 8; default uses retained study tables.')
-    phytmo = commands.add_parser('phytmo',help='Verify or reanalyse the bundled original PHYTMO files.')
+    phytmo = commands.add_parser('phytmo',help='Verify or reanalyse locally prepared original PHYTMO files.')
     actions = phytmo.add_subparsers(dest='action',required=True)
     for action,help_text in [('verify','Check archive and every original CSV against SHA-256 manifests.'),
                              ('analyse','Recompute optical scores, A, participant pairs and bootstrap intervals.')]:
